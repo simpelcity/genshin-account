@@ -1,20 +1,20 @@
 {
-  "last_updated": "2026-11-19T12:18",
+  "last_updated": "2026-12-01T13:31",
   "teams": [
     {
       "team_name": "Stellar-Conduct",
       "team_members": [
         {
-          "id": 10000112,
-          "name": "Escoffier"
+          "id": 10000137,
+          "name": "Valeriy"
         },
         {
           "id": 100000013,
           "name": "Traveler"
         },
         {
-          "id": 10000137,
-          "name": "Valeriy"
+          "id": 10000112,
+          "name": "Escoffier"
         },
         {
           "id": 10000136,
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "team_name": "Explo squad",
+      "team_name": "Explo Squad",
       "team_members": [
         {
           "id": 100000013,
@@ -170,23 +170,44 @@
       ]
     },
     {
-      "team_name": "Stellar-Conduct2",
+      "team_name": "Explo Squad 2",
       "team_members": [
         {
-          "id": 10000137,
-          "name": "Valeriy"
+          "id": 10000083,
+          "name": "Lynette"
+        },
+        {
+          "id": 10000100,
+          "name": "Kachina"
+        },
+        {
+          "id": 10000089,
+          "name": "Furina"
+        },
+        {
+          "id": 10000003,
+          "name": "Jean"
+        }
+      ]
+    },
+    {
+      "team_name": "Explo Squad 3",
+      "team_members": [
+        {
+          "id": 10000089,
+          "name": "Furina"
+        },
+        {
+          "id": 10000003,
+          "name": "Jean"
+        },
+        {
+          "id": 10000083,
+          "name": "Lynette"
         },
         {
           "id": 100000013,
           "name": "Traveler"
-        },
-        {
-          "id": 10000112,
-          "name": "Escoffier"
-        },
-        {
-          "id": 10000136,
-          "name": "Mitya"
         }
       ]
     }
