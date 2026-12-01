@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-25T10:25",
+  "last_updated": "2026-12-01T13:15",
   "characters": [
     {
       "base": {
@@ -51,15 +51,15 @@
       },
       "relics": [
         {
-          "id": 47543,
-          "name": "Honor to Your Devotion",
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/80425abeeb96bfefbfcb2b49cd5339db.png",
+          "id": 48543,
+          "name": "Foundryman's Conjecture",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/09729586ce0f78f5111f9ee8d25eb431.png",
           "pos": 1,
           "rarity": 5,
-          "level": 8,
+          "level": 12,
           "set": {
-            "id": 2150471,
-            "name": "Scarlet Proof",
+            "id": 2150481,
+            "name": "Heart of the Furnace",
             "affixes": [
               {
                 "activation_number": 2,
@@ -67,30 +67,30 @@
               },
               {
                 "activation_number": 4,
-                "effect": "Increases the equipping character's CRIT Rate by 16%, and their Stellar Swirl reaction DMG dealt by 40%, for 10s after they trigger a Stellar Swirl reaction."
+                "effect": "Increases the equipping character's ATK by 12% for 12s when they trigger a Stellar Glimmer reaction or deal Stellar Glimmer reaction DMG. Also increases Stellar Glimmer reaction DMG dealt by all nearby party members by 50%. The above effects can trigger even when the equipping character is not on the field, and the DMG bonus from multiple Artifact Sets with the same name do not stack."
               }
             ]
           },
           "pos_name": "Flower of Life",
           "main_property": {
             "property_type": 2,
-            "value": "2342",
+            "value": "3155",
             "times": 0
           },
           "sub_property_list": [
             {
-              "property_type": 9,
-              "value": "5.8%",
+              "property_type": 22,
+              "value": "6.2%",
               "times": 0
             },
             {
-              "property_type": 28,
-              "value": "21",
-              "times": 0
+              "property_type": 6,
+              "value": "10.5%",
+              "times": 1
             },
             {
-              "property_type": 5,
-              "value": "33",
+              "property_type": 3,
+              "value": "9.9%",
               "times": 1
             },
             {
@@ -256,7 +256,7 @@
           "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/11eeed27d2d7fbb0ab34f03c87325688.png",
           "pos": 5,
           "rarity": 4,
-          "level": 8,
+          "level": 12,
           "set": {
             "id": 2150471,
             "name": "Scarlet Proof",
@@ -274,29 +274,29 @@
           "pos_name": "Circlet of Logos",
           "main_property": {
             "property_type": 22,
-            "value": "27.4%",
+            "value": "36.9%",
             "times": 0
           },
           "sub_property_list": [
             {
-              "property_type": 23,
-              "value": "4.7%",
-              "times": 0
-            },
-            {
-              "property_type": 28,
+              "property_type": 8,
               "value": "13",
               "times": 0
             },
             {
-              "property_type": 2,
-              "value": "215",
+              "property_type": 5,
+              "value": "11",
+              "times": 0
+            },
+            {
+              "property_type": 6,
+              "value": "3.7%",
               "times": 0
             },
             {
               "property_type": 20,
-              "value": "2.8%",
-              "times": 0
+              "value": "5.3%",
+              "times": 1
             }
           ]
         }
@@ -374,32 +374,32 @@
         {
           "property_type": 2000,
           "base": "11701",
-          "add": "3407",
-          "final": "15108"
+          "add": "5164",
+          "final": "16865"
         },
         {
           "property_type": 20,
-          "base": "24.7%",
+          "base": "27.2%",
           "add": "",
-          "final": "24.7%"
+          "final": "27.2%"
         },
         {
           "property_type": 2001,
           "base": "787",
-          "add": "1081",
-          "final": "1868"
+          "add": "1171",
+          "final": "1958"
         },
         {
           "property_type": 22,
-          "base": "88.3%",
+          "base": "104.0%",
           "add": "",
-          "final": "88.3%"
+          "final": "104.0%"
         },
         {
           "property_type": 2002,
           "base": "644",
-          "add": "144",
-          "final": "788"
+          "add": "119",
+          "final": "763"
         },
         {
           "property_type": 26,
@@ -409,9 +409,9 @@
         },
         {
           "property_type": 28,
-          "base": "34",
+          "base": "0",
           "add": "",
-          "final": "34"
+          "final": "0"
         },
         {
           "property_type": 27,
@@ -427,35 +427,35 @@
         },
         {
           "property_type": 23,
-          "base": "122.8%",
+          "base": "118.1%",
           "add": "",
-          "final": "122.8%"
+          "final": "118.1%"
         }
       ],
       "base_properties": [
         {
           "property_type": 2000,
           "base": "11701",
-          "add": "3407",
-          "final": "15108"
+          "add": "5164",
+          "final": "16865"
         },
         {
           "property_type": 2001,
           "base": "787",
-          "add": "1081",
-          "final": "1868"
+          "add": "1171",
+          "final": "1958"
         },
         {
           "property_type": 2002,
           "base": "644",
-          "add": "144",
-          "final": "788"
+          "add": "119",
+          "final": "763"
         },
         {
           "property_type": 28,
-          "base": "34",
+          "base": "0",
           "add": "",
-          "final": "34"
+          "final": "0"
         },
         {
           "property_type": 999999,
@@ -467,15 +467,15 @@
       "extra_properties": [
         {
           "property_type": 20,
-          "base": "24.7%",
+          "base": "27.2%",
           "add": "",
-          "final": "24.7%"
+          "final": "27.2%"
         },
         {
           "property_type": 22,
-          "base": "88.3%",
+          "base": "104.0%",
           "add": "",
-          "final": "88.3%"
+          "final": "104.0%"
         },
         {
           "property_type": 26,
@@ -491,9 +491,9 @@
         },
         {
           "property_type": 23,
-          "base": "122.8%",
+          "base": "118.1%",
           "add": "",
-          "final": "122.8%"
+          "final": "118.1%"
         },
         {
           "property_type": 80,
@@ -943,12 +943,12 @@
           ]
         },
         {
-          "id": 32423,
+          "id": 32523,
           "name": "Golden Bird's Shedding",
           "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/602ca7b9fb450ee7df76b2d2ecbfb18e.png",
           "pos": 2,
-          "rarity": 4,
-          "level": 8,
+          "rarity": 5,
+          "level": 4,
           "set": {
             "id": 2150321,
             "name": "Golden Troupe",
@@ -966,28 +966,28 @@
           "pos_name": "Plume of Death",
           "main_property": {
             "property_type": 5,
-            "value": "137",
+            "value": "100",
             "times": 0
           },
           "sub_property_list": [
             {
-              "property_type": 3,
-              "value": "4.2%",
-              "times": 0
-            },
-            {
-              "property_type": 2,
-              "value": "406",
-              "times": 1
-            },
-            {
-              "property_type": 28,
-              "value": "19",
+              "property_type": 23,
+              "value": "4.5%",
               "times": 0
             },
             {
               "property_type": 22,
-              "value": "5.6%",
+              "value": "7.8%",
+              "times": 0
+            },
+            {
+              "property_type": 8,
+              "value": "23",
+              "times": 0
+            },
+            {
+              "property_type": 20,
+              "value": "2.7%",
               "times": 0
             }
           ]
@@ -1216,32 +1216,32 @@
         {
           "property_type": 2000,
           "base": "11777",
-          "add": "4858",
-          "final": "16635"
+          "add": "3957",
+          "final": "15734"
         },
         {
           "property_type": 20,
-          "base": "42.0%",
+          "base": "44.7%",
           "add": "",
-          "final": "42.0%"
+          "final": "44.7%"
         },
         {
           "property_type": 2001,
           "base": "869",
-          "add": "295",
-          "final": "1165"
+          "add": "258",
+          "final": "1128"
         },
         {
           "property_type": 22,
-          "base": "134.6%",
+          "base": "136.8%",
           "add": "",
-          "final": "134.6%"
+          "final": "136.8%"
         },
         {
           "property_type": 2002,
           "base": "646",
-          "add": "63",
-          "final": "709"
+          "add": "86",
+          "final": "732"
         },
         {
           "property_type": 26,
@@ -1251,9 +1251,9 @@
         },
         {
           "property_type": 28,
-          "base": "107",
+          "base": "89",
           "add": "",
-          "final": "107"
+          "final": "89"
         },
         {
           "property_type": 27,
@@ -1269,35 +1269,35 @@
         },
         {
           "property_type": 23,
-          "base": "148.7%",
+          "base": "153.3%",
           "add": "",
-          "final": "148.7%"
+          "final": "153.3%"
         }
       ],
       "base_properties": [
         {
           "property_type": 2000,
           "base": "11777",
-          "add": "4858",
-          "final": "16635"
+          "add": "3957",
+          "final": "15734"
         },
         {
           "property_type": 2001,
           "base": "869",
-          "add": "295",
-          "final": "1165"
+          "add": "258",
+          "final": "1128"
         },
         {
           "property_type": 2002,
           "base": "646",
-          "add": "63",
-          "final": "709"
+          "add": "86",
+          "final": "732"
         },
         {
           "property_type": 28,
-          "base": "107",
+          "base": "89",
           "add": "",
-          "final": "107"
+          "final": "89"
         },
         {
           "property_type": 999999,
@@ -1309,15 +1309,15 @@
       "extra_properties": [
         {
           "property_type": 20,
-          "base": "42.0%",
+          "base": "44.7%",
           "add": "",
-          "final": "42.0%"
+          "final": "44.7%"
         },
         {
           "property_type": 22,
-          "base": "134.6%",
+          "base": "136.8%",
           "add": "",
-          "final": "134.6%"
+          "final": "136.8%"
         },
         {
           "property_type": 26,
@@ -1333,9 +1333,9 @@
         },
         {
           "property_type": 23,
-          "base": "148.7%",
+          "base": "153.3%",
           "add": "",
-          "final": "148.7%"
+          "final": "153.3%"
         },
         {
           "property_type": 80,
@@ -6511,7 +6511,7 @@
           "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a0cf98d/06fa300aff19d3a5de4c4ce6048a5404.png",
           "pos": 1,
           "rarity": 5,
-          "level": 18,
+          "level": 20,
           "set": {
             "id": 2150461,
             "name": "Disenchantment in Deep Shadow",
@@ -6529,14 +6529,14 @@
           "pos_name": "Flower of Life",
           "main_property": {
             "property_type": 2,
-            "value": "4374",
+            "value": "4780",
             "times": 0
           },
           "sub_property_list": [
             {
               "property_type": 20,
-              "value": "10.5%",
-              "times": 2
+              "value": "14.4%",
+              "times": 3
             },
             {
               "property_type": 8,
@@ -6606,12 +6606,62 @@
           ]
         },
         {
-          "id": 46553,
-          "name": "Moment That Ceased Upon Waking From Grand Dreams",
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a0cf98d/fb048f9cd39a2dcec3caf61eeba5da3a.png",
+          "id": 75553,
+          "name": "Gladiator's Longing",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/34b9935fadcb083f8b4db3c4fd915754.png",
           "pos": 3,
           "rarity": 5,
-          "level": 12,
+          "level": 18,
+          "set": {
+            "id": 2150011,
+            "name": "Gladiator's Finale",
+            "affixes": [
+              {
+                "activation_number": 2,
+                "effect": "ATK +18%."
+              },
+              {
+                "activation_number": 4,
+                "effect": "If the wielder of this artifact set uses a Sword, Claymore or Polearm, increases their Normal Attack DMG by 35%."
+              }
+            ]
+          },
+          "pos_name": "Sands of Eon",
+          "main_property": {
+            "property_type": 6,
+            "value": "42.7%",
+            "times": 0
+          },
+          "sub_property_list": [
+            {
+              "property_type": 22,
+              "value": "7.8%",
+              "times": 0
+            },
+            {
+              "property_type": 8,
+              "value": "63",
+              "times": 2
+            },
+            {
+              "property_type": 2,
+              "value": "209",
+              "times": 0
+            },
+            {
+              "property_type": 20,
+              "value": "7.4%",
+              "times": 1
+            }
+          ]
+        },
+        {
+          "id": 46513,
+          "name": "Ovations That Ceased Upon Festivity",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a0cf98d/c28506a99c203909248bf259774760c4.png",
+          "pos": 4,
+          "rarity": 5,
+          "level": 20,
           "set": {
             "id": 2150461,
             "name": "Disenchantment in Deep Shadow",
@@ -6626,82 +6676,32 @@
               }
             ]
           },
-          "pos_name": "Sands of Eon",
+          "pos_name": "Goblet of Eonothem",
           "main_property": {
             "property_type": 6,
-            "value": "30.8%",
+            "value": "46.6%",
             "times": 0
           },
           "sub_property_list": [
             {
               "property_type": 2,
-              "value": "209",
+              "value": "508",
+              "times": 1
+            },
+            {
+              "property_type": 5,
+              "value": "47",
+              "times": 2
+            },
+            {
+              "property_type": 28,
+              "value": "19",
               "times": 0
             },
             {
               "property_type": 8,
               "value": "39",
               "times": 1
-            },
-            {
-              "property_type": 5,
-              "value": "29",
-              "times": 1
-            },
-            {
-              "property_type": 3,
-              "value": "4.7%",
-              "times": 0
-            }
-          ]
-        },
-        {
-          "id": 77513,
-          "name": "Wanderer's String-Kettle",
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/00068fbfdac5602f0ebd3d6a2b85d0bc.png",
-          "pos": 4,
-          "rarity": 5,
-          "level": 12,
-          "set": {
-            "id": 2150031,
-            "name": "Wanderer's Troupe",
-            "affixes": [
-              {
-                "activation_number": 2,
-                "effect": "Increases Elemental Mastery by 80."
-              },
-              {
-                "activation_number": 4,
-                "effect": "Increases Charged Attack DMG by 35% if the character uses a Catalyst or a Bow."
-              }
-            ]
-          },
-          "pos_name": "Goblet of Eonothem",
-          "main_property": {
-            "property_type": 6,
-            "value": "30.8%",
-            "times": 0
-          },
-          "sub_property_list": [
-            {
-              "property_type": 2,
-              "value": "747",
-              "times": 2
-            },
-            {
-              "property_type": 28,
-              "value": "21",
-              "times": 0
-            },
-            {
-              "property_type": 9,
-              "value": "5.1%",
-              "times": 0
-            },
-            {
-              "property_type": 22,
-              "value": "7.0%",
-              "times": 0
             }
           ]
         },
@@ -6835,32 +6835,32 @@
         {
           "property_type": 2000,
           "base": "10875",
-          "add": "8956",
-          "final": "19831"
+          "add": "8616",
+          "final": "19491"
         },
         {
           "property_type": 20,
-          "base": "48.6%",
+          "base": "59.9%",
           "add": "",
-          "final": "48.6%"
+          "final": "59.9%"
         },
         {
           "property_type": 2001,
           "base": "823",
-          "add": "1213",
-          "final": "2036"
+          "add": "1458",
+          "final": "2282"
         },
         {
           "property_type": 22,
-          "base": "108.8%",
+          "base": "109.6%",
           "add": "",
-          "final": "108.8%"
+          "final": "109.6%"
         },
         {
           "property_type": 2002,
           "base": "683",
-          "add": "124",
-          "final": "807"
+          "add": "152",
+          "final": "835"
         },
         {
           "property_type": 26,
@@ -6870,9 +6870,9 @@
         },
         {
           "property_type": 28,
-          "base": "84",
+          "base": "82",
           "add": "",
-          "final": "84"
+          "final": "82"
         },
         {
           "property_type": 27,
@@ -6897,26 +6897,26 @@
         {
           "property_type": 2000,
           "base": "10875",
-          "add": "8956",
-          "final": "19831"
+          "add": "8616",
+          "final": "19491"
         },
         {
           "property_type": 2001,
           "base": "823",
-          "add": "1213",
-          "final": "2036"
+          "add": "1458",
+          "final": "2282"
         },
         {
           "property_type": 2002,
           "base": "683",
-          "add": "124",
-          "final": "807"
+          "add": "152",
+          "final": "835"
         },
         {
           "property_type": 28,
-          "base": "84",
+          "base": "82",
           "add": "",
-          "final": "84"
+          "final": "82"
         },
         {
           "property_type": 999999,
@@ -6928,15 +6928,15 @@
       "extra_properties": [
         {
           "property_type": 20,
-          "base": "48.6%",
+          "base": "59.9%",
           "add": "",
-          "final": "48.6%"
+          "final": "59.9%"
         },
         {
           "property_type": 22,
-          "base": "108.8%",
+          "base": "109.6%",
           "add": "",
-          "final": "108.8%"
+          "final": "109.6%"
         },
         {
           "property_type": 26,
@@ -7071,32 +7071,32 @@
         {
           "skill_id": 100554,
           "skill_type": 1,
-          "level": 4,
+          "level": 6,
           "desc": "<color=#FFD780FF>Normal Attack</color>\\nPerforms up to 5 rapid strikes.\\n\\n<color=#FFD780FF>Charged Attack</color>\\nConsumes a certain amount of Stamina to unleash 2 rapid sword strikes.\\n\\n<color=#FFD780FF>Plunging Attack</color>\\nPlunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
           "skill_affix_list": [
             {
               "name": "1-Hit DMG",
-              "value": "56.9%"
+              "value": "64.6%"
             },
             {
               "name": "2-Hit DMG",
-              "value": "55.6%"
+              "value": "63.1%"
             },
             {
               "name": "3-Hit DMG",
-              "value": "67.8%"
+              "value": "77.0%"
             },
             {
               "name": "4-Hit DMG",
-              "value": "74.6%"
+              "value": "84.8%"
             },
             {
               "name": "5-Hit DMG",
-              "value": "90.5%"
+              "value": "103%"
             },
             {
               "name": "Charged Attack DMG",
-              "value": "71.5%+92.4%"
+              "value": "81.3%+105%"
             },
             {
               "name": "Charged Attack Stamina Cost",
@@ -7104,11 +7104,11 @@
             },
             {
               "name": "Plunge DMG",
-              "value": "81.8%"
+              "value": "92.9%"
             },
             {
               "name": "Low/High Plunge DMG",
-              "value": "164%/204%"
+              "value": "186%/232%"
             }
           ],
           "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f71a/3f016e2d606ca39ea86e24d5245dfa5b.png",
@@ -7123,16 +7123,16 @@
         {
           "skill_id": 10127,
           "skill_type": 1,
-          "level": 7,
+          "level": 8,
           "desc": "Stabs at the opponent with the Traveler's weapon, which releases an ice-cold fog. This deals <color=#99FFFFFF>Cryo DMG</color> to opponents up ahead and forms a Frostpierce Star next to the Traveler.\\n\\n<color=#FFD780FF>Frostpierce Star</color>\\n· Follows your own party members around the field and periodically fires ice crystals at nearby opponents, dealing <color=#99FFFFFF>Cryo DMG</color>.\\n<color=#FFD780FF>Radiance: Stellar-Conduct</color>: The Frostpierce Star will no longer fire ice crystals at opponents at intervals but will instead fire an ice crystal at opponents in a coordinated attack when the Traveler hits an opponent with a Normal Attack, Charged Attack, or Plunging Attack. This effect can trigger once every 0.2s.\\n· When an opponent is hit with an ice crystal, the Traveler gains 1 stack of {LINK#N10050002}<color=#FFD780FF>Frostglow</color>{/LINK} (max 8 stacks).\\n· When not in combat, <color=#FFD780FF>Frostglow</color> expires after 30s.\\n\\n<i>You observed the formation of frost together with Paimon.</i>",
           "skill_affix_list": [
             {
               "name": "Skill DMG",
-              "value": "137.5%"
+              "value": "146.7%"
             },
             {
               "name": "Ice Crystal DMG",
-              "value": "32.1%"
+              "value": "34.2%"
             },
             {
               "name": "Frostpierce Star Duration",
@@ -7155,32 +7155,32 @@
         {
           "skill_id": 10128,
           "skill_type": 1,
-          "level": 8,
+          "level": 10,
           "desc": "Generates an ice javelin with the power of Cryo, then directs it at enemies to deal multiple instances of <color=#99FFFFFF>Cryo DMG</color>.\\nWhen cast, the Traveler consumes all existing stacks of <color=#FFD780FF>Frostglow</color>, which in turn increases the DMG dealt by this Elemental Burst. When 8 stacks of {LINK#N10050002}<color=#FFD780FF>Frostglow</color>{/LINK} are consumed, the number of DMG instances caused by the javelins is also increased.\\n\\n{LINK#N11500004}<color=#FFD780FF>Radiance: Stellar Glimmer</color>{/LINK}: DMG from the current Elemental Burst is changed to <color=#99FFFFFF>Cryo DMG</color> of the corresponding Stellar Glimmer reaction type.\\n\\n<i>You felt the keen edge of the icicles alongside Paimon.</i>",
           "skill_affix_list": [
             {
               "name": "Ice Javelin DMG",
-              "value": "88.2%/Strike"
+              "value": "99.2%/Strike"
             },
             {
               "name": "Frostglow DMG Bonus",
-              "value": "4.4%"
+              "value": "5.0%"
             },
             {
               "name": "Stellar-Conduct Ice Javelin Single Strike DMG",
-              "value": "58.8%"
+              "value": "66.2%"
             },
             {
               "name": "Stellar-Conduct Frostglow DMG Bonus",
-              "value": "2.9%"
+              "value": "3.3%"
             },
             {
               "name": "Stellar Swirl Ice Javelin Single Strike DMG",
-              "value": "88.2%"
+              "value": "99.2%"
             },
             {
               "name": "Stellar Swirl Frostglow DMG Bonus",
-              "value": "4.4%"
+              "value": "5.0%"
             },
             {
               "name": "No. of Strikes in Attack",
@@ -8219,15 +8219,15 @@
           ]
         },
         {
-          "id": 47422,
-          "name": "Glory to Your Legacy",
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/f60c04735c5a36d349a2802b51e9b6fc.png",
+          "id": 48524,
+          "name": "Foundryman's Observation",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/6d43279928ae731e4199ff123ecd210e.png",
           "pos": 2,
-          "rarity": 4,
-          "level": 12,
+          "rarity": 5,
+          "level": 0,
           "set": {
-            "id": 2150471,
-            "name": "Scarlet Proof",
+            "id": 2150481,
+            "name": "Heart of the Furnace",
             "affixes": [
               {
                 "activation_number": 2,
@@ -8235,135 +8235,130 @@
               },
               {
                 "activation_number": 4,
-                "effect": "Increases the equipping character's CRIT Rate by 16%, and their Stellar Swirl reaction DMG dealt by 40%, for 10s after they trigger a Stellar Swirl reaction."
+                "effect": "Increases the equipping character's ATK by 12% for 12s when they trigger a Stellar Glimmer reaction or deal Stellar Glimmer reaction DMG. Also increases Stellar Glimmer reaction DMG dealt by all nearby party members by 50%. The above effects can trigger even when the equipping character is not on the field, and the DMG bonus from multiple Artifact Sets with the same name do not stack."
               }
             ]
           },
           "pos_name": "Plume of Death",
           "main_property": {
             "property_type": 5,
-            "value": "185",
+            "value": "47",
             "times": 0
           },
           "sub_property_list": [
             {
-              "property_type": 22,
-              "value": "5.6%",
+              "property_type": 6,
+              "value": "5.3%",
               "times": 0
             },
             {
               "property_type": 23,
-              "value": "4.7%",
+              "value": "4.5%",
               "times": 0
             },
             {
-              "property_type": 6,
-              "value": "7.0%",
-              "times": 1
+              "property_type": 3,
+              "value": "4.1%",
+              "times": 0
             },
             {
               "property_type": 20,
-              "value": "2.8%",
+              "value": "3.9%",
               "times": 0
             }
           ]
         },
         {
-          "id": 59453,
-          "name": "Exile's Pocket Watch",
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/f9dd8d807eaa9ec5997b9c0e6f7cd48c.png",
+          "id": 46553,
+          "name": "Moment That Ceased Upon Waking From Grand Dreams",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a0cf98d/fb048f9cd39a2dcec3caf61eeba5da3a.png",
           "pos": 3,
-          "rarity": 4,
-          "level": 8,
+          "rarity": 5,
+          "level": 12,
           "set": {
-            "id": 2100091,
-            "name": "The Exile",
+            "id": 2150461,
+            "name": "Disenchantment in Deep Shadow",
             "affixes": [
               {
                 "activation_number": 2,
-                "effect": "Energy Recharge +20%"
+                "effect": "ATK +18%."
               },
               {
                 "activation_number": 4,
-                "effect": "Using an Elemental Burst regenerates 2 Energy for all party members (excluding the wearer) every 2s for 6s. This effect cannot stack."
+                "effect": "Increases Superconduct Reaction DMG by 80% and Stellar-Conduct Reaction DMG by 40%. When the wielder attacks opponents affected by Superconduct or Stellar-Conduct, this attack's CRIT Rate is increased by 16%."
               }
             ]
           },
           "pos_name": "Sands of Eon",
           "main_property": {
-            "property_type": 23,
-            "value": "22.8%",
+            "property_type": 6,
+            "value": "30.8%",
             "times": 0
           },
           "sub_property_list": [
             {
               "property_type": 2,
-              "value": "430",
+              "value": "209",
+              "times": 0
+            },
+            {
+              "property_type": 8,
+              "value": "39",
               "times": 1
             },
             {
-              "property_type": 22,
-              "value": "5.6%",
-              "times": 0
+              "property_type": 5,
+              "value": "29",
+              "times": 1
             },
             {
-              "property_type": 28,
-              "value": "17",
-              "times": 0
-            },
-            {
-              "property_type": 6,
-              "value": "3.7%",
+              "property_type": 3,
+              "value": "4.7%",
               "times": 0
             }
           ]
         },
         {
-          "id": 59412,
-          "name": "Exile's Goblet",
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/7847bfdeab60c072ec09b17462505cdc.png",
+          "id": 46513,
+          "name": "Ovations That Ceased Upon Festivity",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a0cf98d/c28506a99c203909248bf259774760c4.png",
           "pos": 4,
-          "rarity": 4,
-          "level": 8,
+          "rarity": 5,
+          "level": 0,
           "set": {
-            "id": 2100091,
-            "name": "The Exile",
+            "id": 2150461,
+            "name": "Disenchantment in Deep Shadow",
             "affixes": [
               {
                 "activation_number": 2,
-                "effect": "Energy Recharge +20%"
+                "effect": "ATK +18%."
               },
               {
                 "activation_number": 4,
-                "effect": "Using an Elemental Burst regenerates 2 Energy for all party members (excluding the wearer) every 2s for 6s. This effect cannot stack."
+                "effect": "Increases Superconduct Reaction DMG by 80% and Stellar-Conduct Reaction DMG by 40%. When the wielder attacks opponents affected by Superconduct or Stellar-Conduct, this attack's CRIT Rate is increased by 16%."
               }
             ]
           },
           "pos_name": "Goblet of Eonothem",
           "main_property": {
             "property_type": 44,
-            "value": "20.6%",
+            "value": "7.0%",
             "times": 0
           },
           "sub_property_list": [
             {
-              "property_type": 3,
-              "value": "4.2%",
+              "property_type": 22,
+              "value": "5.4%",
               "times": 0
             },
             {
               "property_type": 5,
-              "value": "16",
+              "value": "18",
               "times": 0
             },
             {
-              "property_type": 22,
-              "value": "5.0%",
-              "times": 0
-            },
-            {
-              "property_type": 28,
-              "value": "13",
+              "property_type": 6,
+              "value": "5.3%",
               "times": 0
             }
           ]
@@ -8374,7 +8369,7 @@
           "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/11eeed27d2d7fbb0ab34f03c87325688.png",
           "pos": 5,
           "rarity": 4,
-          "level": 8,
+          "level": 16,
           "set": {
             "id": 2150471,
             "name": "Scarlet Proof",
@@ -8392,29 +8387,29 @@
           "pos_name": "Circlet of Logos",
           "main_property": {
             "property_type": 20,
-            "value": "13.7%",
+            "value": "23.2%",
             "times": 0
           },
           "sub_property_list": [
             {
-              "property_type": 23,
-              "value": "4.7%",
-              "times": 0
-            },
-            {
               "property_type": 8,
-              "value": "19",
+              "value": "17",
               "times": 0
             },
             {
-              "property_type": 3,
-              "value": "4.7%",
+              "property_type": 22,
+              "value": "11.2%",
+              "times": 1
+            },
+            {
+              "property_type": 9,
+              "value": "5.8%",
               "times": 0
             },
             {
-              "property_type": 5,
-              "value": "12",
-              "times": 0
+              "property_type": 2,
+              "value": "406",
+              "times": 1
             }
           ]
         }
@@ -8498,32 +8493,32 @@
         {
           "property_type": 2000,
           "base": "11243",
-          "add": "4972",
-          "final": "16215"
+          "add": "5144",
+          "final": "16387"
         },
         {
           "property_type": 20,
-          "base": "21.5%",
+          "base": "32.1%",
           "add": "",
-          "final": "21.5%"
+          "final": "32.1%"
         },
         {
           "property_type": 2001,
           "base": "530",
-          "add": "628",
-          "final": "1158"
+          "add": "671",
+          "final": "1200"
         },
         {
           "property_type": 22,
-          "base": "66.2%",
+          "base": "66.6%",
           "add": "",
-          "final": "66.2%"
+          "final": "66.6%"
         },
         {
           "property_type": 2002,
           "base": "588",
-          "add": "53",
-          "final": "641"
+          "add": "125",
+          "final": "713"
         },
         {
           "property_type": 26,
@@ -8533,9 +8528,9 @@
         },
         {
           "property_type": 28,
-          "base": "30",
+          "base": "0",
           "add": "",
-          "final": "30"
+          "final": "0"
         },
         {
           "property_type": 27,
@@ -8545,41 +8540,41 @@
         },
         {
           "property_type": 44,
-          "base": "20.6%",
+          "base": "7.0%",
           "add": "",
-          "final": "20.6%"
+          "final": "7.0%"
         },
         {
           "property_type": 23,
-          "base": "160.4%",
+          "base": "112.8%",
           "add": "",
-          "final": "160.4%"
+          "final": "112.8%"
         }
       ],
       "base_properties": [
         {
           "property_type": 2000,
           "base": "11243",
-          "add": "4972",
-          "final": "16215"
+          "add": "5144",
+          "final": "16387"
         },
         {
           "property_type": 2001,
           "base": "530",
-          "add": "628",
-          "final": "1158"
+          "add": "671",
+          "final": "1200"
         },
         {
           "property_type": 2002,
           "base": "588",
-          "add": "53",
-          "final": "641"
+          "add": "125",
+          "final": "713"
         },
         {
           "property_type": 28,
-          "base": "30",
+          "base": "0",
           "add": "",
-          "final": "30"
+          "final": "0"
         },
         {
           "property_type": 999999,
@@ -8591,15 +8586,15 @@
       "extra_properties": [
         {
           "property_type": 20,
-          "base": "21.5%",
+          "base": "32.1%",
           "add": "",
-          "final": "21.5%"
+          "final": "32.1%"
         },
         {
           "property_type": 22,
-          "base": "66.2%",
+          "base": "66.6%",
           "add": "",
-          "final": "66.2%"
+          "final": "66.6%"
         },
         {
           "property_type": 26,
@@ -8615,9 +8610,9 @@
         },
         {
           "property_type": 23,
-          "base": "160.4%",
+          "base": "112.8%",
           "add": "",
-          "final": "160.4%"
+          "final": "112.8%"
         },
         {
           "property_type": 80,
@@ -8683,9 +8678,9 @@
         },
         {
           "property_type": 44,
-          "base": "20.6%",
+          "base": "7.0%",
           "add": "",
-          "final": "20.6%"
+          "final": "7.0%"
         },
         {
           "property_type": 54,
@@ -15186,37 +15181,37 @@
         "side_icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f727/7e050106377d0f3946fe28b681dc5da4.png",
         "weapon_type": 13,
         "weapon": {
-          "id": 13407,
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/7db45b7a84bb80468aaf0f5f430e9bdc.png",
+          "id": 13401,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/cf0f39f3f9fddd9fdcafe921ca8cff1a.png",
           "type": 13,
           "rarity": 4,
-          "level": 40,
+          "level": 7,
           "affix_level": 1,
-          "name": "Favonius Lance"
+          "name": "Dragon's Bane"
         }
       },
       "weapon": {
-        "id": 13407,
-        "name": "Favonius Lance",
-        "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/7db45b7a84bb80468aaf0f5f430e9bdc.png",
+        "id": 13401,
+        "name": "Dragon's Bane",
+        "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/cf0f39f3f9fddd9fdcafe921ca8cff1a.png",
         "type": 13,
         "rarity": 4,
-        "level": 40,
-        "promote_level": 2,
+        "level": 7,
+        "promote_level": 0,
         "type_name": "Polearm",
-        "desc": "A polearm made in the style of the Knights of Favonius. Its shaft is straight, and its tip flows lightly like the wind.",
+        "desc": "A polearm decorated with an entwining golden dragon. Light and sharp, this weapon may very well kill dragons with ease.",
         "affix_level": 1,
         "main_property": {
           "property_type": 4,
           "base": "",
           "add": "",
-          "final": "252"
+          "final": "60"
         },
         "sub_property": {
-          "property_type": 23,
+          "property_type": 28,
           "base": "",
           "add": "",
-          "final": "17.2%"
+          "final": "56"
         }
       },
       "relics": [
@@ -15490,9 +15485,9 @@
         },
         {
           "property_type": 2001,
-          "base": "382",
-          "add": "69",
-          "final": "451"
+          "base": "148",
+          "add": "58",
+          "final": "207"
         },
         {
           "property_type": 22,
@@ -15514,9 +15509,9 @@
         },
         {
           "property_type": 28,
-          "base": "0",
+          "base": "56",
           "add": "",
-          "final": "0"
+          "final": "56"
         },
         {
           "property_type": 27,
@@ -15532,9 +15527,9 @@
         },
         {
           "property_type": 23,
-          "base": "144.5%",
+          "base": "124.7%",
           "add": "",
-          "final": "144.5%"
+          "final": "124.7%"
         }
       ],
       "base_properties": [
@@ -15546,9 +15541,9 @@
         },
         {
           "property_type": 2001,
-          "base": "382",
-          "add": "69",
-          "final": "451"
+          "base": "148",
+          "add": "58",
+          "final": "207"
         },
         {
           "property_type": 2002,
@@ -15558,15 +15553,15 @@
         },
         {
           "property_type": 28,
-          "base": "0",
+          "base": "56",
           "add": "",
-          "final": "0"
+          "final": "56"
         },
         {
           "property_type": 999999,
-          "base": "220",
+          "base": "240",
           "add": "",
-          "final": "220"
+          "final": "240"
         }
       ],
       "extra_properties": [
@@ -15596,9 +15591,9 @@
         },
         {
           "property_type": 23,
-          "base": "144.5%",
+          "base": "124.7%",
           "add": "",
-          "final": "144.5%"
+          "final": "124.7%"
         },
         {
           "property_type": 80,
@@ -16724,12 +16719,62 @@
           ]
         },
         {
-          "id": 75423,
-          "name": "Gladiator's Destiny",
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/5f120cdac0fc7783d0ba6d1452818d5d.png",
+          "id": 46523,
+          "name": "Sharpness That Ceased Upon Wondrous Creation",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a0cf98d/78cfacac47588a8472a40d5c411b4b6d.png",
           "pos": 2,
-          "rarity": 4,
-          "level": 0,
+          "rarity": 5,
+          "level": 8,
+          "set": {
+            "id": 2150461,
+            "name": "Disenchantment in Deep Shadow",
+            "affixes": [
+              {
+                "activation_number": 2,
+                "effect": "ATK +18%."
+              },
+              {
+                "activation_number": 4,
+                "effect": "Increases Superconduct Reaction DMG by 80% and Stellar-Conduct Reaction DMG by 40%. When the wielder attacks opponents affected by Superconduct or Stellar-Conduct, this attack's CRIT Rate is increased by 16%."
+              }
+            ]
+          },
+          "pos_name": "Plume of Death",
+          "main_property": {
+            "property_type": 5,
+            "value": "152",
+            "times": 0
+          },
+          "sub_property_list": [
+            {
+              "property_type": 9,
+              "value": "5.1%",
+              "times": 0
+            },
+            {
+              "property_type": 20,
+              "value": "3.5%",
+              "times": 0
+            },
+            {
+              "property_type": 8,
+              "value": "35",
+              "times": 1
+            },
+            {
+              "property_type": 2,
+              "value": "299",
+              "times": 0
+            }
+          ]
+        },
+        {
+          "id": 75553,
+          "name": "Gladiator's Longing",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/34b9935fadcb083f8b4db3c4fd915754.png",
+          "pos": 3,
+          "rarity": 5,
+          "level": 4,
           "set": {
             "id": 2150011,
             "name": "Gladiator's Finale",
@@ -16744,71 +16789,31 @@
               }
             ]
           },
-          "pos_name": "Plume of Death",
-          "main_property": {
-            "property_type": 5,
-            "value": "42",
-            "times": 0
-          },
-          "sub_property_list": [
-            {
-              "property_type": 9,
-              "value": "5.3%",
-              "times": 0
-            },
-            {
-              "property_type": 2,
-              "value": "191",
-              "times": 0
-            },
-            {
-              "property_type": 28,
-              "value": "13",
-              "times": 0
-            }
-          ]
-        },
-        {
-          "id": 48553,
-          "name": "Foundryman's Calculus",
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/0119db4ca0f7c650686e2da11b9c6a1d.png",
-          "pos": 3,
-          "rarity": 5,
-          "level": 0,
-          "set": {
-            "id": 2150481,
-            "name": "Heart of the Furnace",
-            "affixes": [
-              {
-                "activation_number": 2,
-                "effect": "ATK +18%."
-              },
-              {
-                "activation_number": 4,
-                "effect": "Increases the equipping character's ATK by 12% for 12s when they trigger a Stellar Glimmer reaction or deal Stellar Glimmer reaction DMG. Also increases Stellar Glimmer reaction DMG dealt by all nearby party members by 50%. The above effects can trigger even when the equipping character is not on the field, and the DMG bonus from multiple Artifact Sets with the same name do not stack."
-              }
-            ]
-          },
           "pos_name": "Sands of Eon",
           "main_property": {
-            "property_type": 9,
-            "value": "8.7%",
+            "property_type": 6,
+            "value": "14.9%",
             "times": 0
           },
           "sub_property_list": [
             {
-              "property_type": 20,
-              "value": "2.7%",
-              "times": 0
-            },
-            {
               "property_type": 2,
-              "value": "239",
+              "value": "269",
               "times": 0
             },
             {
-              "property_type": 8,
-              "value": "21",
+              "property_type": 22,
+              "value": "7.8%",
+              "times": 0
+            },
+            {
+              "property_type": 5,
+              "value": "16",
+              "times": 0
+            },
+            {
+              "property_type": 9,
+              "value": "6.6%",
               "times": 0
             }
           ]
@@ -16836,7 +16841,7 @@
           },
           "pos_name": "Goblet of Eonothem",
           "main_property": {
-            "property_type": 6,
+            "property_type": 45,
             "value": "7.0%",
             "times": 0
           },
@@ -16848,12 +16853,12 @@
             },
             {
               "property_type": 5,
-              "value": "18",
+              "value": "16",
               "times": 0
             },
             {
-              "property_type": 9,
-              "value": "5.1%",
+              "property_type": 22,
+              "value": "5.4%",
               "times": 0
             }
           ]
@@ -16982,32 +16987,32 @@
         {
           "property_type": 2000,
           "base": "5027",
-          "add": "3803",
-          "final": "8830"
+          "add": "3941",
+          "final": "8968"
         },
         {
           "property_type": 20,
-          "base": "15.1%",
+          "base": "15.9%",
           "add": "",
-          "final": "15.1%"
+          "final": "15.9%"
         },
         {
           "property_type": 2001,
           "base": "214",
-          "add": "140",
-          "final": "355"
+          "add": "281",
+          "final": "495"
         },
         {
           "property_type": 22,
-          "base": "55.4%",
+          "base": "68.7%",
           "add": "",
-          "final": "55.4%"
+          "final": "68.7%"
         },
         {
           "property_type": 2002,
           "base": "333",
-          "add": "192",
-          "final": "524"
+          "add": "181",
+          "final": "513"
         },
         {
           "property_type": 26,
@@ -17017,9 +17022,9 @@
         },
         {
           "property_type": 28,
-          "base": "34",
+          "base": "21",
           "add": "",
-          "final": "34"
+          "final": "21"
         },
         {
           "property_type": 27,
@@ -17029,9 +17034,9 @@
         },
         {
           "property_type": 45,
-          "base": "0.0%",
+          "base": "7.0%",
           "add": "",
-          "final": "0.0%"
+          "final": "7.0%"
         },
         {
           "property_type": 23,
@@ -17044,26 +17049,26 @@
         {
           "property_type": 2000,
           "base": "5027",
-          "add": "3803",
-          "final": "8830"
+          "add": "3941",
+          "final": "8968"
         },
         {
           "property_type": 2001,
           "base": "214",
-          "add": "140",
-          "final": "355"
+          "add": "281",
+          "final": "495"
         },
         {
           "property_type": 2002,
           "base": "333",
-          "add": "192",
-          "final": "524"
+          "add": "181",
+          "final": "513"
         },
         {
           "property_type": 28,
-          "base": "34",
+          "base": "21",
           "add": "",
-          "final": "34"
+          "final": "21"
         },
         {
           "property_type": 999999,
@@ -17075,15 +17080,15 @@
       "extra_properties": [
         {
           "property_type": 20,
-          "base": "15.1%",
+          "base": "15.9%",
           "add": "",
-          "final": "15.1%"
+          "final": "15.9%"
         },
         {
           "property_type": 22,
-          "base": "55.4%",
+          "base": "68.7%",
           "add": "",
-          "final": "55.4%"
+          "final": "68.7%"
         },
         {
           "property_type": 26,
@@ -17191,9 +17196,9 @@
         },
         {
           "property_type": 45,
-          "base": "0.0%",
+          "base": "7.0%",
           "add": "",
-          "final": "0.0%"
+          "final": "7.0%"
         },
         {
           "property_type": 55,
@@ -18207,37 +18212,37 @@
         "side_icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f727/2781c4fee00e263195f4c1f8cc7aa337.png",
         "weapon_type": 1,
         "weapon": {
-          "id": 11301,
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/78feee812f5df4c3a886d93a06092da1.png",
+          "id": 11406,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/d859d175bb85b6add3dc3df1fb8abc5a.png",
           "type": 1,
-          "rarity": 3,
-          "level": 40,
-          "affix_level": 5,
-          "name": "Cool Steel"
+          "rarity": 4,
+          "level": 70,
+          "affix_level": 2,
+          "name": "Prototype Rancour"
         }
       },
       "weapon": {
-        "id": 11301,
-        "name": "Cool Steel",
-        "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/78feee812f5df4c3a886d93a06092da1.png",
+        "id": 11406,
+        "name": "Prototype Rancour",
+        "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/d859d175bb85b6add3dc3df1fb8abc5a.png",
         "type": 1,
-        "rarity": 3,
-        "level": 40,
-        "promote_level": 1,
+        "rarity": 4,
+        "level": 70,
+        "promote_level": 4,
         "type_name": "Sword",
-        "desc": "A reliable steel-forged weapon that serves as a testament to the great adventures of its old master.",
-        "affix_level": 5,
+        "desc": "An ancient longsword discovered in the Blackcliff Forge that cuts through rocks like a hot knife through butter.",
+        "affix_level": 2,
         "main_property": {
           "property_type": 4,
           "base": "",
           "add": "",
-          "final": "169"
+          "final": "429"
         },
         "sub_property": {
-          "property_type": 6,
+          "property_type": 30,
           "base": "",
           "add": "",
-          "final": "19.7%"
+          "final": "28.4%"
         }
       },
       "relics": [
@@ -18511,9 +18516,9 @@
         },
         {
           "property_type": 2001,
-          "base": "262",
-          "add": "101",
-          "final": "363"
+          "base": "522",
+          "add": "71",
+          "final": "592"
         },
         {
           "property_type": 22,
@@ -18567,9 +18572,9 @@
         },
         {
           "property_type": 2001,
-          "base": "262",
-          "add": "101",
-          "final": "363"
+          "base": "522",
+          "add": "71",
+          "final": "592"
         },
         {
           "property_type": 2002,
@@ -18585,9 +18590,9 @@
         },
         {
           "property_type": 999999,
-          "base": "220",
+          "base": "240",
           "add": "",
-          "final": "220"
+          "final": "240"
         }
       ],
       "extra_properties": [
@@ -18721,9 +18726,9 @@
         },
         {
           "property_type": 30,
-          "base": "0.0%",
+          "base": "28.4%",
           "add": "",
-          "final": "0.0%"
+          "final": "28.4%"
         },
         {
           "property_type": 29,
@@ -21800,37 +21805,37 @@
         "side_icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f727/11ee069d5e9ba93fb4325eabd5f16ef1.png",
         "weapon_type": 10,
         "weapon": {
-          "id": 14409,
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/811ff594eebe6cc05f12e02662803239.png",
+          "id": 14302,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/aff08755a2149ffb6c0fa7d1d189a222.png",
           "type": 10,
-          "rarity": 4,
-          "level": 1,
-          "affix_level": 1,
-          "name": "Eye of Perception"
+          "rarity": 3,
+          "level": 50,
+          "affix_level": 5,
+          "name": "Thrilling Tales of Dragon Slayers"
         }
       },
       "weapon": {
-        "id": 14409,
-        "name": "Eye of Perception",
-        "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/811ff594eebe6cc05f12e02662803239.png",
+        "id": 14302,
+        "name": "Thrilling Tales of Dragon Slayers",
+        "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/aff08755a2149ffb6c0fa7d1d189a222.png",
         "type": 10,
-        "rarity": 4,
-        "level": 1,
-        "promote_level": 0,
+        "rarity": 3,
+        "level": 50,
+        "promote_level": 2,
         "type_name": "Catalyst",
-        "desc": "A dim black glaze pearl that is said to have the power to read the purity of one's heart.",
-        "affix_level": 1,
+        "desc": "A fictional story of a band of five heroes who go off on a dragon hunt. It is poorly written and structurally incoherent. Its value lies in the many lessons that can be learned from failure.",
+        "affix_level": 5,
         "main_property": {
           "property_type": 4,
           "base": "",
           "add": "",
-          "final": "41"
+          "final": "216"
         },
         "sub_property": {
-          "property_type": 6,
+          "property_type": 3,
           "base": "",
           "add": "",
-          "final": "12.0%"
+          "final": "22.8%"
         }
       },
       "relics": [
@@ -22076,8 +22081,8 @@
         {
           "property_type": 2000,
           "base": "2570",
-          "add": "1258",
-          "final": "3828"
+          "add": "1844",
+          "final": "4414"
         },
         {
           "property_type": 20,
@@ -22087,9 +22092,9 @@
         },
         {
           "property_type": 2001,
-          "base": "111",
-          "add": "67",
-          "final": "177"
+          "base": "286",
+          "add": "81",
+          "final": "367"
         },
         {
           "property_type": 22,
@@ -22138,14 +22143,14 @@
         {
           "property_type": 2000,
           "base": "2570",
-          "add": "1258",
-          "final": "3828"
+          "add": "1844",
+          "final": "4414"
         },
         {
           "property_type": 2001,
-          "base": "111",
-          "add": "67",
-          "final": "177"
+          "base": "286",
+          "add": "81",
+          "final": "367"
         },
         {
           "property_type": 2002,
@@ -22499,37 +22504,37 @@
         "side_icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f727/40653a8bca56c6e205d2a01b2f6f9a00.png",
         "weapon_type": 1,
         "weapon": {
-          "id": 11303,
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/6b735c4a2cc309a44c5c682f81364261.png",
+          "id": 11424,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/86a26398db607012d49be9f7e0dd0476.png",
           "type": 1,
-          "rarity": 3,
-          "level": 40,
+          "rarity": 4,
+          "level": 1,
           "affix_level": 1,
-          "name": "Traveler's Handy Sword"
+          "name": "Wolf-Fang"
         }
       },
       "weapon": {
-        "id": 11303,
-        "name": "Traveler's Handy Sword",
-        "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/6b735c4a2cc309a44c5c682f81364261.png",
+        "id": 11424,
+        "name": "Wolf-Fang",
+        "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/86a26398db607012d49be9f7e0dd0476.png",
         "type": 1,
-        "rarity": 3,
-        "level": 40,
-        "promote_level": 2,
+        "rarity": 4,
+        "level": 1,
+        "promote_level": 0,
         "type_name": "Sword",
-        "desc": "A handy steel sword which contains scissors, a magnifying glass, tinder, and other useful items in its sheath.",
+        "desc": "Legend has it that this longsword was once used by a wandering knight in the distant past.",
         "affix_level": 1,
         "main_property": {
           "property_type": 4,
           "base": "",
           "add": "",
-          "final": "207"
+          "final": "42"
         },
         "sub_property": {
-          "property_type": 9,
+          "property_type": 20,
           "base": "",
           "add": "",
-          "final": "16.4%"
+          "final": "6.0%"
         }
       },
       "relics": [
@@ -22812,15 +22817,15 @@
         },
         {
           "property_type": 20,
-          "base": "17.0%",
+          "base": "23.0%",
           "add": "",
-          "final": "17.0%"
+          "final": "23.0%"
         },
         {
           "property_type": 2001,
-          "base": "256",
-          "add": "73",
-          "final": "329"
+          "base": "92",
+          "add": "60",
+          "final": "152"
         },
         {
           "property_type": 22,
@@ -22831,8 +22836,8 @@
         {
           "property_type": 2002,
           "base": "153",
-          "add": "40",
-          "final": "193"
+          "add": "15",
+          "final": "168"
         },
         {
           "property_type": 26,
@@ -22874,15 +22879,15 @@
         },
         {
           "property_type": 2001,
-          "base": "256",
-          "add": "73",
-          "final": "329"
+          "base": "92",
+          "add": "60",
+          "final": "152"
         },
         {
           "property_type": 2002,
           "base": "153",
-          "add": "40",
-          "final": "193"
+          "add": "15",
+          "final": "168"
         },
         {
           "property_type": 28,
@@ -22892,17 +22897,17 @@
         },
         {
           "property_type": 999999,
-          "base": "220",
+          "base": "240",
           "add": "",
-          "final": "220"
+          "final": "240"
         }
       ],
       "extra_properties": [
         {
           "property_type": 20,
-          "base": "17.0%",
+          "base": "23.0%",
           "add": "",
-          "final": "17.0%"
+          "final": "23.0%"
         },
         {
           "property_type": 22,
@@ -24008,7 +24013,7 @@
         "name": "Mitya",
         "element": "Electro",
         "fetter": 6,
-        "level": 87,
+        "level": 90,
         "rarity": 5,
         "actived_constellation_num": 1,
         "image": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/image_7/3737799e7624da61da147e5727774470.png",
@@ -24020,7 +24025,7 @@
           "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6aea6776/ec4643eca7890833b5b415f7ad5dc79b.png",
           "type": 10,
           "rarity": 5,
-          "level": 84,
+          "level": 90,
           "affix_level": 1,
           "name": "Starsealed Edict"
         }
@@ -24031,7 +24036,7 @@
         "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6aea6776/ec4643eca7890833b5b415f7ad5dc79b.png",
         "type": 10,
         "rarity": 5,
-        "level": 84,
+        "level": 90,
         "promote_level": 6,
         "type_name": "Catalyst",
         "desc": "A hefty tome containing the Royal Energy Commission's internal rules and procedures, with numerous entries dating back many years.",
@@ -24040,13 +24045,13 @@
           "property_type": 4,
           "base": "",
           "add": "",
-          "final": "520"
+          "final": "542"
         },
         "sub_property": {
           "property_type": 22,
           "base": "",
           "add": "",
-          "final": "80.4%"
+          "final": "88.2%"
         }
       },
       "relics": [
@@ -24056,7 +24061,7 @@
           "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/5ff2da2140ec40936c57a7e3c00368c8.png",
           "pos": 1,
           "rarity": 5,
-          "level": 18,
+          "level": 20,
           "set": {
             "id": 2150031,
             "name": "Wanderer's Troupe",
@@ -24074,14 +24079,14 @@
           "pos_name": "Flower of Life",
           "main_property": {
             "property_type": 2,
-            "value": "4374",
+            "value": "4780",
             "times": 0
           },
           "sub_property_list": [
             {
               "property_type": 22,
-              "value": "11.7%",
-              "times": 1
+              "value": "17.9%",
+              "times": 2
             },
             {
               "property_type": 3,
@@ -24106,7 +24111,7 @@
           "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/f6c8890ea69ba66c882603f03ea20322.png",
           "pos": 2,
           "rarity": 4,
-          "level": 12,
+          "level": 16,
           "set": {
             "id": 2150261,
             "name": "Gilded Dreams",
@@ -24124,14 +24129,14 @@
           "pos_name": "Plume of Death",
           "main_property": {
             "property_type": 5,
-            "value": "185",
+            "value": "232",
             "times": 0
           },
           "sub_property_list": [
             {
               "property_type": 22,
-              "value": "4.4%",
-              "times": 0
+              "value": "10.0%",
+              "times": 1
             },
             {
               "property_type": 3,
@@ -24156,7 +24161,7 @@
           "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/00cfc809485c04ff1092838901c8c413.png",
           "pos": 3,
           "rarity": 5,
-          "level": 8,
+          "level": 20,
           "set": {
             "id": 2150031,
             "name": "Wanderer's Troupe",
@@ -24174,14 +24179,14 @@
           "pos_name": "Sands of Eon",
           "main_property": {
             "property_type": 28,
-            "value": "91",
+            "value": "187",
             "times": 0
           },
           "sub_property_list": [
             {
               "property_type": 8,
-              "value": "21",
-              "times": 0
+              "value": "37",
+              "times": 1
             },
             {
               "property_type": 9,
@@ -24190,8 +24195,8 @@
             },
             {
               "property_type": 23,
-              "value": "5.2%",
-              "times": 0
+              "value": "16.2%",
+              "times": 2
             },
             {
               "property_type": 6,
@@ -24206,7 +24211,7 @@
           "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/b3ad7ec5ac0a0deb2ebee69dc07400fd.png",
           "pos": 4,
           "rarity": 4,
-          "level": 8,
+          "level": 16,
           "set": {
             "id": 2150261,
             "name": "Gilded Dreams",
@@ -24224,7 +24229,7 @@
           "pos_name": "Goblet of Eonothem",
           "main_property": {
             "property_type": 28,
-            "value": "82",
+            "value": "139",
             "times": 0
           },
           "sub_property_list": [
@@ -24245,8 +24250,8 @@
             },
             {
               "property_type": 6,
-              "value": "3.3%",
-              "times": 0
+              "value": "11.2%",
+              "times": 2
             }
           ]
         },
@@ -24373,9 +24378,9 @@
       "selected_properties": [
         {
           "property_type": 2000,
-          "base": "11387",
-          "add": "6381",
-          "final": "17769"
+          "base": "11634",
+          "add": "6824",
+          "final": "18457"
         },
         {
           "property_type": 20,
@@ -24385,21 +24390,21 @@
         },
         {
           "property_type": 2001,
-          "base": "778",
-          "add": "333",
-          "final": "1110"
+          "base": "805",
+          "add": "449",
+          "final": "1254"
         },
         {
           "property_type": 22,
-          "base": "220.7%",
+          "base": "240.3%",
           "add": "",
-          "final": "220.7%"
+          "final": "240.3%"
         },
         {
           "property_type": 2002,
-          "base": "775",
-          "add": "236",
-          "final": "1011"
+          "base": "792",
+          "add": "255",
+          "final": "1047"
         },
         {
           "property_type": 26,
@@ -24409,9 +24414,9 @@
         },
         {
           "property_type": 28,
-          "base": "494",
+          "base": "646",
           "add": "",
-          "final": "494"
+          "final": "646"
         },
         {
           "property_type": 27,
@@ -24427,35 +24432,35 @@
         },
         {
           "property_type": 23,
-          "base": "105.2%",
+          "base": "116.2%",
           "add": "",
-          "final": "105.2%"
+          "final": "116.2%"
         }
       ],
       "base_properties": [
         {
           "property_type": 2000,
-          "base": "11387",
-          "add": "6381",
-          "final": "17769"
+          "base": "11634",
+          "add": "6824",
+          "final": "18457"
         },
         {
           "property_type": 2001,
-          "base": "778",
-          "add": "333",
-          "final": "1110"
+          "base": "805",
+          "add": "449",
+          "final": "1254"
         },
         {
           "property_type": 2002,
-          "base": "775",
-          "add": "236",
-          "final": "1011"
+          "base": "792",
+          "add": "255",
+          "final": "1047"
         },
         {
           "property_type": 28,
-          "base": "494",
+          "base": "646",
           "add": "",
-          "final": "494"
+          "final": "646"
         },
         {
           "property_type": 999999,
@@ -24473,9 +24478,9 @@
         },
         {
           "property_type": 22,
-          "base": "220.7%",
+          "base": "240.3%",
           "add": "",
-          "final": "220.7%"
+          "final": "240.3%"
         },
         {
           "property_type": 26,
@@ -24491,9 +24496,9 @@
         },
         {
           "property_type": 23,
-          "base": "105.2%",
+          "base": "116.2%",
           "add": "",
-          "final": "105.2%"
+          "final": "116.2%"
         },
         {
           "property_type": 80,
@@ -24610,24 +24615,24 @@
         {
           "skill_id": 11361,
           "skill_type": 1,
-          "level": 3,
+          "level": 7,
           "desc": "<color=#FFD780FF>Normal Attack</color>\\nPerforms a maximum of 3 attacks that deal <color=#FFACFFFF>Electro DMG</color>.\\n\\n<color=#FFD780FF>Charged Attack</color>\\nConsumes a certain amount of Stamina to deal <color=#FFACFFFF>AoE Electro DMG</color> to the area in front after a short casting time.\\nMitya will instead perform the special Charged Attack <color=#FFD780FF>Gradient Detonation</color>, which consumes no Stamina, if a <color=#FFD780FF>{LINK#N11360002}Detection Core: Overload{/LINK}</color> created by Mitya himself is currently on the field and he has at least 1 <color=#FFD780FF>{LINK#N11360001}Gradient Beacon{/LINK}</color>: Deals 1 instance of <color=#FFACFFFF>AoE Electro DMG</color> to the area in front and continuously consumes <color=#FFD780FF>Gradient Beacons</color> while held. Each <color=#FFD780FF>Gradient Beacon</color> consumed deals 1 instance of <color=#FFACFFFF>AoE Electro DMG</color> to the area in front that is considered Stellar-Conduct reaction DMG.\\n\\n<color=#FFD780FF>Plunging Attack</color>\\nPlunges from mid-air to strike the ground below, damaging opponents along the path and dealing <color=#FFACFFFF>AoE Electro DMG</color> upon impact.",
           "skill_affix_list": [
             {
               "name": "1-Hit DMG",
-              "value": "67.6%"
+              "value": "88.2%"
             },
             {
               "name": "2-Hit DMG",
-              "value": "55.5%"
+              "value": "72.5%"
             },
             {
               "name": "3-Hit DMG",
-              "value": "79.4%"
+              "value": "103.5%"
             },
             {
               "name": "Charged Attack DMG",
-              "value": "157.4%"
+              "value": "205.3%"
             },
             {
               "name": "Charged Attack Stamina Cost",
@@ -24635,19 +24640,19 @@
             },
             {
               "name": "Plunge DMG",
-              "value": "66.1%"
+              "value": "89.9%"
             },
             {
               "name": "Low/High Plunge DMG",
-              "value": "132.1%/165.0%"
+              "value": "179.7%/224.5%"
             },
             {
               "name": "Gradient Detonation DMG",
-              "value": "193.2%"
+              "value": "252.0%"
             },
             {
               "name": "Gradient Detonation Stellar-Conduct DMG",
-              "value": "257.6% Elemental Mastery"
+              "value": "336.0% Elemental Mastery"
             }
           ],
           "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f71a/2c014e6053c4f0d032e1d1ff0c6de0e1.png",
@@ -24706,12 +24711,12 @@
         {
           "skill_id": 11364,
           "skill_type": 1,
-          "level": 4,
+          "level": 6,
           "desc": "Let the elements burst forth like inspiration itself! Deals <color=#FFACFFFF>AoE Electro DMG</color> and creates 3 <color=#FFD780FF>{LINK#N11360001}Gradient Beacons{/LINK}</color>.",
           "skill_affix_list": [
             {
               "name": "Skill DMG",
-              "value": "417.0% ATK+834.0% Elemental Mastery"
+              "value": "467.0% ATK+934.1% Elemental Mastery"
             },
             {
               "name": "Gradient Beacons Generated",
@@ -24825,8 +24830,8 @@
         "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/0a024f0f2e06e99d67f112cd12eef4af.png",
         "name": "Furina",
         "element": "Hydro",
-        "fetter": 1,
-        "level": 70,
+        "fetter": 2,
+        "level": 80,
         "rarity": 5,
         "actived_constellation_num": 0,
         "image": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/image_7/58caba691327772ae49b7b008f1802d4.png",
@@ -24919,51 +24924,51 @@
           ]
         },
         {
-          "id": 77523,
-          "name": "Bard's Arrow Feather",
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/70e4bef4acbb4d4789923c3e546aeaf1.png",
+          "id": 32423,
+          "name": "Golden Bird's Shedding",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/602ca7b9fb450ee7df76b2d2ecbfb18e.png",
           "pos": 2,
-          "rarity": 5,
+          "rarity": 4,
           "level": 8,
           "set": {
-            "id": 2150031,
-            "name": "Wanderer's Troupe",
+            "id": 2150321,
+            "name": "Golden Troupe",
             "affixes": [
               {
                 "activation_number": 2,
-                "effect": "Increases Elemental Mastery by 80."
+                "effect": "Increases Elemental Skill DMG by 20%."
               },
               {
                 "activation_number": 4,
-                "effect": "Increases Charged Attack DMG by 35% if the character uses a Catalyst or a Bow."
+                "effect": "Increases Elemental Skill DMG by 25%. Additionally, when not on the field, Elemental Skill DMG will be further increased by 25%. This effect will be cleared 2s after taking the field."
               }
             ]
           },
           "pos_name": "Plume of Death",
           "main_property": {
             "property_type": 5,
-            "value": "152",
+            "value": "137",
             "times": 0
           },
           "sub_property_list": [
             {
-              "property_type": 22,
-              "value": "7.8%",
-              "times": 0
-            },
-            {
-              "property_type": 6,
-              "value": "4.1%",
-              "times": 0
-            },
-            {
               "property_type": 3,
-              "value": "8.7%",
-              "times": 1
+              "value": "4.2%",
+              "times": 0
             },
             {
               "property_type": 2,
-              "value": "209",
+              "value": "406",
+              "times": 1
+            },
+            {
+              "property_type": 28,
+              "value": "19",
+              "times": 0
+            },
+            {
+              "property_type": 22,
+              "value": "5.6%",
               "times": 0
             }
           ]
@@ -25069,46 +25074,51 @@
           ]
         },
         {
-          "id": 77533,
-          "name": "Conductor's Top Hat",
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/83903a2b1f0da3e6aeab6328089c9595.png",
+          "id": 32432,
+          "name": "Golden Troupe's Reward",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/0ce935ed4560fe809ef9334c344853f5.png",
           "pos": 5,
-          "rarity": 5,
-          "level": 0,
+          "rarity": 4,
+          "level": 8,
           "set": {
-            "id": 2150031,
-            "name": "Wanderer's Troupe",
+            "id": 2150321,
+            "name": "Golden Troupe",
             "affixes": [
               {
                 "activation_number": 2,
-                "effect": "Increases Elemental Mastery by 80."
+                "effect": "Increases Elemental Skill DMG by 20%."
               },
               {
                 "activation_number": 4,
-                "effect": "Increases Charged Attack DMG by 35% if the character uses a Catalyst or a Bow."
+                "effect": "Increases Elemental Skill DMG by 25%. Additionally, when not on the field, Elemental Skill DMG will be further increased by 25%. This effect will be cleared 2s after taking the field."
               }
             ]
           },
           "pos_name": "Circlet of Logos",
           "main_property": {
             "property_type": 22,
-            "value": "9.3%",
+            "value": "27.4%",
             "times": 0
           },
           "sub_property_list": [
             {
-              "property_type": 6,
-              "value": "4.1%",
-              "times": 0
-            },
-            {
-              "property_type": 2,
-              "value": "209",
-              "times": 0
-            },
-            {
               "property_type": 8,
-              "value": "21",
+              "value": "15",
+              "times": 0
+            },
+            {
+              "property_type": 23,
+              "value": "4.7%",
+              "times": 0
+            },
+            {
+              "property_type": 6,
+              "value": "3.7%",
+              "times": 0
+            },
+            {
+              "property_type": 3,
+              "value": "3.3%",
               "times": 0
             }
           ]
@@ -25186,33 +25196,33 @@
       "selected_properties": [
         {
           "property_type": 2000,
-          "base": "11712",
-          "add": "9393",
-          "final": "21105"
+          "base": "13505",
+          "add": "10183",
+          "final": "23688"
         },
         {
           "property_type": 20,
-          "base": "14.6%",
+          "base": "19.4%",
           "add": "",
-          "final": "14.6%"
+          "final": "19.4%"
         },
         {
           "property_type": 2001,
-          "base": "594",
-          "add": "270",
-          "final": "864"
+          "base": "623",
+          "add": "232",
+          "final": "855"
         },
         {
           "property_type": 22,
-          "base": "162.3%",
+          "base": "178.2%",
           "add": "",
-          "final": "162.3%"
+          "final": "178.2%"
         },
         {
           "property_type": 2002,
-          "base": "532",
-          "add": "60",
-          "final": "592"
+          "base": "614",
+          "add": "54",
+          "final": "668"
         },
         {
           "property_type": 26,
@@ -25222,9 +25232,9 @@
         },
         {
           "property_type": 28,
-          "base": "141",
+          "base": "79",
           "add": "",
-          "final": "141"
+          "final": "79"
         },
         {
           "property_type": 27,
@@ -25240,35 +25250,35 @@
         },
         {
           "property_type": 23,
-          "base": "109.7%",
+          "base": "114.4%",
           "add": "",
-          "final": "109.7%"
+          "final": "114.4%"
         }
       ],
       "base_properties": [
         {
           "property_type": 2000,
-          "base": "11712",
-          "add": "9393",
-          "final": "21105"
+          "base": "13505",
+          "add": "10183",
+          "final": "23688"
         },
         {
           "property_type": 2001,
-          "base": "594",
-          "add": "270",
-          "final": "864"
+          "base": "623",
+          "add": "232",
+          "final": "855"
         },
         {
           "property_type": 2002,
-          "base": "532",
-          "add": "60",
-          "final": "592"
+          "base": "614",
+          "add": "54",
+          "final": "668"
         },
         {
           "property_type": 28,
-          "base": "141",
+          "base": "79",
           "add": "",
-          "final": "141"
+          "final": "79"
         },
         {
           "property_type": 999999,
@@ -25280,15 +25290,15 @@
       "extra_properties": [
         {
           "property_type": 20,
-          "base": "14.6%",
+          "base": "19.4%",
           "add": "",
-          "final": "14.6%"
+          "final": "19.4%"
         },
         {
           "property_type": 22,
-          "base": "162.3%",
+          "base": "178.2%",
           "add": "",
-          "final": "162.3%"
+          "final": "178.2%"
         },
         {
           "property_type": 26,
@@ -25304,9 +25314,9 @@
         },
         {
           "property_type": 23,
-          "base": "109.7%",
+          "base": "114.4%",
           "add": "",
-          "final": "109.7%"
+          "final": "114.4%"
         },
         {
           "property_type": 80,
@@ -26487,7 +26497,7 @@
         "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6aea6776/2cd496faf46d4727430723b840e61881.png",
         "name": "Valeriy",
         "element": "Electro",
-        "fetter": 5,
+        "fetter": 6,
         "level": 70,
         "rarity": 4,
         "actived_constellation_num": 6,
@@ -26681,23 +26691,23 @@
           ]
         },
         {
-          "id": 46513,
-          "name": "Ovations That Ceased Upon Festivity",
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a0cf98d/c28506a99c203909248bf259774760c4.png",
+          "id": 77513,
+          "name": "Wanderer's String-Kettle",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/00068fbfdac5602f0ebd3d6a2b85d0bc.png",
           "pos": 4,
           "rarity": 5,
           "level": 12,
           "set": {
-            "id": 2150461,
-            "name": "Disenchantment in Deep Shadow",
+            "id": 2150031,
+            "name": "Wanderer's Troupe",
             "affixes": [
               {
                 "activation_number": 2,
-                "effect": "ATK +18%."
+                "effect": "Increases Elemental Mastery by 80."
               },
               {
                 "activation_number": 4,
-                "effect": "Increases Superconduct Reaction DMG by 80% and Stellar-Conduct Reaction DMG by 40%. When the wielder attacks opponents affected by Superconduct or Stellar-Conduct, this attack's CRIT Rate is increased by 16%."
+                "effect": "Increases Charged Attack DMG by 35% if the character uses a Catalyst or a Bow."
               }
             ]
           },
@@ -26710,22 +26720,22 @@
           "sub_property_list": [
             {
               "property_type": 2,
-              "value": "508",
-              "times": 1
-            },
-            {
-              "property_type": 5,
-              "value": "29",
-              "times": 1
+              "value": "747",
+              "times": 2
             },
             {
               "property_type": 28,
-              "value": "19",
+              "value": "21",
               "times": 0
             },
             {
-              "property_type": 8,
-              "value": "19",
+              "property_type": 9,
+              "value": "5.1%",
+              "times": 0
+            },
+            {
+              "property_type": 22,
+              "value": "7.0%",
               "times": 0
             }
           ]
@@ -26854,8 +26864,8 @@
         {
           "property_type": 2000,
           "base": "7729",
-          "add": "3779",
-          "final": "11508"
+          "add": "4018",
+          "final": "11747"
         },
         {
           "property_type": 20,
@@ -26866,20 +26876,20 @@
         {
           "property_type": 2001,
           "base": "626",
-          "add": "1186",
-          "final": "1812"
+          "add": "1157",
+          "final": "1783"
         },
         {
           "property_type": 22,
-          "base": "50.0%",
+          "base": "57.0%",
           "add": "",
-          "final": "50.0%"
+          "final": "57.0%"
         },
         {
           "property_type": 2002,
           "base": "543",
-          "add": "191",
-          "final": "734"
+          "add": "201",
+          "final": "744"
         },
         {
           "property_type": 26,
@@ -26889,9 +26899,9 @@
         },
         {
           "property_type": 28,
-          "base": "77",
+          "base": "79",
           "add": "",
-          "final": "77"
+          "final": "79"
         },
         {
           "property_type": 27,
@@ -26916,26 +26926,26 @@
         {
           "property_type": 2000,
           "base": "7729",
-          "add": "3779",
-          "final": "11508"
+          "add": "4018",
+          "final": "11747"
         },
         {
           "property_type": 2001,
           "base": "626",
-          "add": "1186",
-          "final": "1812"
+          "add": "1157",
+          "final": "1783"
         },
         {
           "property_type": 2002,
           "base": "543",
-          "add": "191",
-          "final": "734"
+          "add": "201",
+          "final": "744"
         },
         {
           "property_type": 28,
-          "base": "77",
+          "base": "79",
           "add": "",
-          "final": "77"
+          "final": "79"
         },
         {
           "property_type": 999999,
@@ -26953,9 +26963,9 @@
         },
         {
           "property_type": 22,
-          "base": "50.0%",
+          "base": "57.0%",
           "add": "",
-          "final": "50.0%"
+          "final": "57.0%"
         },
         {
           "property_type": 26,
@@ -27154,16 +27164,16 @@
         {
           "skill_id": 30602,
           "skill_type": 1,
-          "level": 5,
+          "level": 6,
           "desc": "Valeriy raises his shield cannon and charges forward, dealing <color=#FFACFFFF>AoE Electro DMG</color>, gaining 40 <color=#FFD780FF>{LINK#N11370003}Impact Momentum{/LINK}</color>, and deploying a Supercharged Shield.\\nThe Supercharged Shield's DMG Absorption scales with Valeriy's ATK, and has 250% absorption efficiency against <color=#FFACFFFF></color>Electro DMG<color=#FFACFFFF></color>.",
           "skill_affix_list": [
             {
               "name": "Skill DMG",
-              "value": "220.0%"
+              "value": "232.4%"
             },
             {
               "name": "Shield DMG Absorption",
-              "value": "276.8% ATK+1899"
+              "value": "292.5% ATK+2074"
             },
             {
               "name": "Shield Duration",
@@ -28815,37 +28825,37 @@
         "side_icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f727/06daf41434926868981682a72bf6e82f.png",
         "weapon_type": 13,
         "weapon": {
-          "id": 13303,
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/badaa063427a6e3f39d9c031b3dddc24.png",
+          "id": 13407,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/7db45b7a84bb80468aaf0f5f430e9bdc.png",
           "type": 13,
-          "rarity": 3,
-          "level": 1,
-          "affix_level": 5,
-          "name": "Black Tassel"
+          "rarity": 4,
+          "level": 40,
+          "affix_level": 1,
+          "name": "Favonius Lance"
         }
       },
       "weapon": {
-        "id": 13303,
-        "name": "Black Tassel",
-        "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/badaa063427a6e3f39d9c031b3dddc24.png",
+        "id": 13407,
+        "name": "Favonius Lance",
+        "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/7db45b7a84bb80468aaf0f5f430e9bdc.png",
         "type": 13,
-        "rarity": 3,
-        "level": 1,
-        "promote_level": 0,
+        "rarity": 4,
+        "level": 40,
+        "promote_level": 2,
         "type_name": "Polearm",
-        "desc": "An exceptionally powerful polearm that also offers a simple but elegant solution to the issue of the easily stained white tassel.",
-        "affix_level": 5,
+        "desc": "A polearm made in the style of the Knights of Favonius. Its shaft is straight, and its tip flows lightly like the wind.",
+        "affix_level": 1,
         "main_property": {
           "property_type": 4,
           "base": "",
           "add": "",
-          "final": "38"
+          "final": "252"
         },
         "sub_property": {
-          "property_type": 3,
+          "property_type": 23,
           "base": "",
           "add": "",
-          "final": "10.2%"
+          "final": "17.2%"
         }
       },
       "relics": [
@@ -29153,8 +29163,8 @@
         {
           "property_type": 2000,
           "base": "989",
-          "add": "3028",
-          "final": "4017"
+          "add": "2927",
+          "final": "3916"
         },
         {
           "property_type": 20,
@@ -29164,9 +29174,9 @@
         },
         {
           "property_type": 2001,
-          "base": "56",
-          "add": "217",
-          "final": "273"
+          "base": "270",
+          "add": "241",
+          "final": "511"
         },
         {
           "property_type": 22,
@@ -29206,23 +29216,23 @@
         },
         {
           "property_type": 23,
-          "base": "129.8%",
+          "base": "147.0%",
           "add": "",
-          "final": "129.8%"
+          "final": "147.0%"
         }
       ],
       "base_properties": [
         {
           "property_type": 2000,
           "base": "989",
-          "add": "3028",
-          "final": "4017"
+          "add": "2927",
+          "final": "3916"
         },
         {
           "property_type": 2001,
-          "base": "56",
-          "add": "217",
-          "final": "273"
+          "base": "270",
+          "add": "241",
+          "final": "511"
         },
         {
           "property_type": 2002,
@@ -29270,9 +29280,9 @@
         },
         {
           "property_type": 23,
-          "base": "129.8%",
+          "base": "147.0%",
           "add": "",
-          "final": "129.8%"
+          "final": "147.0%"
         },
         {
           "property_type": 80,
@@ -32616,37 +32626,37 @@
         "side_icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f727/2964c67bb9181d96e02695a1fc4f5bf9.png",
         "weapon_type": 13,
         "weapon": {
-          "id": 13407,
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/7db45b7a84bb80468aaf0f5f430e9bdc.png",
+          "id": 13502,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/32df7904999ca5913e0501847a6f57b0.png",
           "type": 13,
-          "rarity": 4,
-          "level": 50,
+          "rarity": 5,
+          "level": 19,
           "affix_level": 1,
-          "name": "Favonius Lance"
+          "name": "Skyward Spine"
         }
       },
       "weapon": {
-        "id": 13407,
-        "name": "Favonius Lance",
-        "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/7db45b7a84bb80468aaf0f5f430e9bdc.png",
+        "id": 13502,
+        "name": "Skyward Spine",
+        "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/32df7904999ca5913e0501847a6f57b0.png",
         "type": 13,
-        "rarity": 4,
-        "level": 50,
-        "promote_level": 3,
+        "rarity": 5,
+        "level": 19,
+        "promote_level": 0,
         "type_name": "Polearm",
-        "desc": "A polearm made in the style of the Knights of Favonius. Its shaft is straight, and its tip flows lightly like the wind.",
+        "desc": "A polearm that symbolizes Dvalin's firm resolve. The upright shaft of this weapon points towards the heavens, clad in the might of sky and wind.",
         "affix_level": 1,
         "main_property": {
           "property_type": 4,
           "base": "",
           "add": "",
-          "final": "319"
+          "final": "129"
         },
         "sub_property": {
           "property_type": 23,
           "base": "",
           "add": "",
-          "final": "19.9%"
+          "final": "12.5%"
         }
       },
       "relics": [
@@ -32980,15 +32990,15 @@
         },
         {
           "property_type": 20,
-          "base": "9.7%",
+          "base": "17.7%",
           "add": "",
-          "final": "9.7%"
+          "final": "17.7%"
         },
         {
           "property_type": 2001,
-          "base": "477",
-          "add": "280",
-          "final": "758"
+          "base": "287",
+          "add": "228",
+          "final": "515"
         },
         {
           "property_type": 22,
@@ -33028,9 +33038,9 @@
         },
         {
           "property_type": 23,
-          "base": "147.5%",
+          "base": "140.1%",
           "add": "",
-          "final": "147.5%"
+          "final": "140.1%"
         }
       ],
       "base_properties": [
@@ -33042,9 +33052,9 @@
         },
         {
           "property_type": 2001,
-          "base": "477",
-          "add": "280",
-          "final": "758"
+          "base": "287",
+          "add": "228",
+          "final": "515"
         },
         {
           "property_type": 2002,
@@ -33068,9 +33078,9 @@
       "extra_properties": [
         {
           "property_type": 20,
-          "base": "9.7%",
+          "base": "17.7%",
           "add": "",
-          "final": "9.7%"
+          "final": "17.7%"
         },
         {
           "property_type": 22,
@@ -33092,9 +33102,9 @@
         },
         {
           "property_type": 23,
-          "base": "147.5%",
+          "base": "140.1%",
           "add": "",
-          "final": "147.5%"
+          "final": "140.1%"
         },
         {
           "property_type": 80,
@@ -35754,37 +35764,37 @@
         "side_icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f727/e0186b49ed0d791ee6b1dc0b125f6613.png",
         "weapon_type": 13,
         "weapon": {
-          "id": 13401,
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/cf0f39f3f9fddd9fdcafe921ca8cff1a.png",
+          "id": 13407,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/7db45b7a84bb80468aaf0f5f430e9bdc.png",
           "type": 13,
           "rarity": 4,
-          "level": 7,
+          "level": 50,
           "affix_level": 1,
-          "name": "Dragon's Bane"
+          "name": "Favonius Lance"
         }
       },
       "weapon": {
-        "id": 13401,
-        "name": "Dragon's Bane",
-        "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/cf0f39f3f9fddd9fdcafe921ca8cff1a.png",
+        "id": 13407,
+        "name": "Favonius Lance",
+        "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/7db45b7a84bb80468aaf0f5f430e9bdc.png",
         "type": 13,
         "rarity": 4,
-        "level": 7,
-        "promote_level": 0,
+        "level": 50,
+        "promote_level": 3,
         "type_name": "Polearm",
-        "desc": "A polearm decorated with an entwining golden dragon. Light and sharp, this weapon may very well kill dragons with ease.",
+        "desc": "A polearm made in the style of the Knights of Favonius. Its shaft is straight, and its tip flows lightly like the wind.",
         "affix_level": 1,
         "main_property": {
           "property_type": 4,
           "base": "",
           "add": "",
-          "final": "60"
+          "final": "319"
         },
         "sub_property": {
-          "property_type": 28,
+          "property_type": 23,
           "base": "",
           "add": "",
-          "final": "56"
+          "final": "19.9%"
         }
       },
       "relics": [
@@ -36088,9 +36098,9 @@
         },
         {
           "property_type": 2001,
-          "base": "76",
+          "base": "335",
           "add": "56",
-          "final": "132"
+          "final": "391"
         },
         {
           "property_type": 22,
@@ -36112,9 +36122,9 @@
         },
         {
           "property_type": 28,
-          "base": "73",
+          "base": "17",
           "add": "",
-          "final": "73"
+          "final": "17"
         },
         {
           "property_type": 27,
@@ -36130,9 +36140,9 @@
         },
         {
           "property_type": 23,
-          "base": "136.2%",
+          "base": "156.1%",
           "add": "",
-          "final": "136.2%"
+          "final": "156.1%"
         }
       ],
       "base_properties": [
@@ -36144,9 +36154,9 @@
         },
         {
           "property_type": 2001,
-          "base": "76",
+          "base": "335",
           "add": "56",
-          "final": "132"
+          "final": "391"
         },
         {
           "property_type": 2002,
@@ -36156,9 +36166,9 @@
         },
         {
           "property_type": 28,
-          "base": "73",
+          "base": "17",
           "add": "",
-          "final": "73"
+          "final": "17"
         },
         {
           "property_type": 999999,
@@ -36194,9 +36204,9 @@
         },
         {
           "property_type": 23,
-          "base": "136.2%",
+          "base": "156.1%",
           "add": "",
-          "final": "136.2%"
+          "final": "156.1%"
         },
         {
           "property_type": 80,
