@@ -5,9 +5,14 @@
   "user_id": 740082438,
   "region": "os_euro",
   "region_name": "Europe Server",
-  "days_active": 78,
+  "days_active": 80,
   "achievements": 501,
   "spiral_abyss": "11-1",
-  "last_updated": "2026-12-01T13:16",
-  "need_update": []
+  "last_updated": "2026-12-02T19:12",
+  "need_update": [
+    "furina",
+    "jean",
+    "rosaria",
+    "alyosha"
+  ]
 }
