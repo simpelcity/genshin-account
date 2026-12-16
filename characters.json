@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T13:15",
+  "last_updated": "2026-12-16T18:23",
   "characters": [
     {
       "base": {
@@ -16,50 +16,50 @@
         "side_icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6ab31696/29b50cdb9288163fc60662473ecf44d5.png",
         "weapon_type": 1,
         "weapon": {
-          "id": 11438,
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6ab31686/0c2f38fc6c8afb31613c16f6f950c517.png",
+          "id": 11436,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/b994ba18cd4931b61958de51b5395d67.png",
           "type": 1,
           "rarity": 4,
-          "level": 80,
-          "affix_level": 5,
-          "name": "Silver Light"
+          "level": 77,
+          "affix_level": 1,
+          "name": "Emberwell"
         }
       },
       "weapon": {
-        "id": 11438,
-        "name": "Silver Light",
-        "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6ab31686/0c2f38fc6c8afb31613c16f6f950c517.png",
+        "id": 11436,
+        "name": "Emberwell",
+        "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/b994ba18cd4931b61958de51b5395d67.png",
         "type": 1,
         "rarity": 4,
-        "level": 80,
-        "promote_level": 6,
+        "level": 77,
+        "promote_level": 5,
         "type_name": "Sword",
-        "desc": "A longsword left behind by Wind Reader, one of the Three Hermits of Guizang in Liyue. Legend has it that it was forged out of sacred silver descended from the heavens, and that it once cleaved flowing sea water into two.",
-        "affix_level": 5,
+        "desc": "A longsword that is entirely gemstone, said to be crafted for the path of righteousness. When unsheathed, it glows with the luster of blue flame.",
+        "affix_level": 1,
         "main_property": {
           "property_type": 4,
           "base": "",
           "add": "",
-          "final": "475"
+          "final": "438"
         },
         "sub_property": {
-          "property_type": 6,
+          "property_type": 28,
           "base": "",
           "add": "",
-          "final": "37.7%"
+          "final": "144"
         }
       },
       "relics": [
         {
-          "id": 48543,
-          "name": "Foundryman's Conjecture",
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/09729586ce0f78f5111f9ee8d25eb431.png",
+          "id": 46544,
+          "name": "Iridescence That Ceased Amidst Glory",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a0cf98d/06fa300aff19d3a5de4c4ce6048a5404.png",
           "pos": 1,
           "rarity": 5,
           "level": 12,
           "set": {
-            "id": 2150481,
-            "name": "Heart of the Furnace",
+            "id": 2150461,
+            "name": "Disenchantment in Deep Shadow",
             "affixes": [
               {
                 "activation_number": 2,
@@ -67,7 +67,7 @@
               },
               {
                 "activation_number": 4,
-                "effect": "Increases the equipping character's ATK by 12% for 12s when they trigger a Stellar Glimmer reaction or deal Stellar Glimmer reaction DMG. Also increases Stellar Glimmer reaction DMG dealt by all nearby party members by 50%. The above effects can trigger even when the equipping character is not on the field, and the DMG bonus from multiple Artifact Sets with the same name do not stack."
+                "effect": "Increases Superconduct Reaction DMG by 80% and Stellar-Conduct Reaction DMG by 40%. When the wielder attacks opponents affected by Superconduct or Stellar-Conduct, this attack's CRIT Rate is increased by 16%."
               }
             ]
           },
@@ -79,24 +79,24 @@
           },
           "sub_property_list": [
             {
-              "property_type": 22,
-              "value": "6.2%",
-              "times": 0
-            },
-            {
-              "property_type": 6,
-              "value": "10.5%",
-              "times": 1
-            },
-            {
               "property_type": 3,
-              "value": "9.9%",
+              "value": "11.1%",
               "times": 1
             },
             {
-              "property_type": 23,
-              "value": "6.5%",
+              "property_type": 5,
+              "value": "19",
               "times": 0
+            },
+            {
+              "property_type": 8,
+              "value": "21",
+              "times": 0
+            },
+            {
+              "property_type": 20,
+              "value": "9.3%",
+              "times": 2
             }
           ]
         },
@@ -374,32 +374,32 @@
         {
           "property_type": 2000,
           "base": "11701",
-          "add": "5164",
-          "final": "16865"
+          "add": "5301",
+          "final": "17002"
         },
         {
           "property_type": 20,
-          "base": "27.2%",
+          "base": "36.5%",
           "add": "",
-          "final": "27.2%"
+          "final": "36.5%"
         },
         {
           "property_type": 2001,
-          "base": "787",
-          "add": "1171",
-          "final": "1958"
+          "base": "750",
+          "add": "784",
+          "final": "1534"
         },
         {
           "property_type": 22,
-          "base": "104.0%",
+          "base": "97.8%",
           "add": "",
-          "final": "104.0%"
+          "final": "97.8%"
         },
         {
           "property_type": 2002,
           "base": "644",
-          "add": "119",
-          "final": "763"
+          "add": "140",
+          "final": "784"
         },
         {
           "property_type": 26,
@@ -409,9 +409,9 @@
         },
         {
           "property_type": 28,
-          "base": "0",
+          "base": "144",
           "add": "",
-          "final": "0"
+          "final": "144"
         },
         {
           "property_type": 27,
@@ -427,35 +427,35 @@
         },
         {
           "property_type": 23,
-          "base": "118.1%",
+          "base": "111.7%",
           "add": "",
-          "final": "118.1%"
+          "final": "111.7%"
         }
       ],
       "base_properties": [
         {
           "property_type": 2000,
           "base": "11701",
-          "add": "5164",
-          "final": "16865"
+          "add": "5301",
+          "final": "17002"
         },
         {
           "property_type": 2001,
-          "base": "787",
-          "add": "1171",
-          "final": "1958"
+          "base": "750",
+          "add": "784",
+          "final": "1534"
         },
         {
           "property_type": 2002,
           "base": "644",
-          "add": "119",
-          "final": "763"
+          "add": "140",
+          "final": "784"
         },
         {
           "property_type": 28,
-          "base": "0",
+          "base": "144",
           "add": "",
-          "final": "0"
+          "final": "144"
         },
         {
           "property_type": 999999,
@@ -467,15 +467,15 @@
       "extra_properties": [
         {
           "property_type": 20,
-          "base": "27.2%",
+          "base": "36.5%",
           "add": "",
-          "final": "27.2%"
+          "final": "36.5%"
         },
         {
           "property_type": 22,
-          "base": "104.0%",
+          "base": "97.8%",
           "add": "",
-          "final": "104.0%"
+          "final": "97.8%"
         },
         {
           "property_type": 26,
@@ -491,9 +491,9 @@
         },
         {
           "property_type": 23,
-          "base": "118.1%",
+          "base": "111.7%",
           "add": "",
-          "final": "118.1%"
+          "final": "111.7%"
         },
         {
           "property_type": 80,
@@ -849,7 +849,7 @@
         "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/681a947b/6c4f7f722b0226a1171ec265485de61c.png",
         "name": "Escoffier",
         "element": "Cryo",
-        "fetter": 8,
+        "fetter": 10,
         "level": 80,
         "rarity": 5,
         "actived_constellation_num": 0,
@@ -898,7 +898,7 @@
           "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/0387d4668712fff33d58fb63596cc4df.png",
           "pos": 1,
           "rarity": 5,
-          "level": 8,
+          "level": 14,
           "set": {
             "id": 2150321,
             "name": "Golden Troupe",
@@ -916,7 +916,7 @@
           "pos_name": "Flower of Life",
           "main_property": {
             "property_type": 2,
-            "value": "2342",
+            "value": "3561",
             "times": 0
           },
           "sub_property_list": [
@@ -937,18 +937,18 @@
             },
             {
               "property_type": 22,
-              "value": "5.4%",
-              "times": 0
+              "value": "13.2%",
+              "times": 1
             }
           ]
         },
         {
-          "id": 32523,
+          "id": 32524,
           "name": "Golden Bird's Shedding",
           "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/602ca7b9fb450ee7df76b2d2ecbfb18e.png",
           "pos": 2,
           "rarity": 5,
-          "level": 4,
+          "level": 12,
           "set": {
             "id": 2150321,
             "name": "Golden Troupe",
@@ -966,69 +966,69 @@
           "pos_name": "Plume of Death",
           "main_property": {
             "property_type": 5,
-            "value": "100",
+            "value": "205",
             "times": 0
           },
           "sub_property_list": [
             {
-              "property_type": 23,
-              "value": "4.5%",
-              "times": 0
-            },
-            {
-              "property_type": 22,
-              "value": "7.8%",
-              "times": 0
-            },
-            {
-              "property_type": 8,
-              "value": "23",
+              "property_type": 28,
+              "value": "19",
               "times": 0
             },
             {
               "property_type": 20,
-              "value": "2.7%",
+              "value": "13.2%",
+              "times": 3
+            },
+            {
+              "property_type": 22,
+              "value": "5.4%",
+              "times": 0
+            },
+            {
+              "property_type": 6,
+              "value": "4.1%",
               "times": 0
             }
           ]
         },
         {
-          "id": 75553,
-          "name": "Gladiator's Longing",
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/34b9935fadcb083f8b4db3c4fd915754.png",
+          "id": 32553,
+          "name": "Golden Era's Prelude",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/623e4ec8f219b8ba5c198444a61ca224.png",
           "pos": 3,
           "rarity": 5,
-          "level": 8,
+          "level": 12,
           "set": {
-            "id": 2150011,
-            "name": "Gladiator's Finale",
+            "id": 2150321,
+            "name": "Golden Troupe",
             "affixes": [
               {
                 "activation_number": 2,
-                "effect": "ATK +18%."
+                "effect": "Increases Elemental Skill DMG by 20%."
               },
               {
                 "activation_number": 4,
-                "effect": "If the wielder of this artifact set uses a Sword, Claymore or Polearm, increases their Normal Attack DMG by 35%."
+                "effect": "Increases Elemental Skill DMG by 25%. Additionally, when not on the field, Elemental Skill DMG will be further increased by 25%. This effect will be cleared 2s after taking the field."
               }
             ]
           },
           "pos_name": "Sands of Eon",
           "main_property": {
             "property_type": 23,
-            "value": "25.4%",
+            "value": "34.2%",
             "times": 0
           },
           "sub_property_list": [
             {
-              "property_type": 20,
-              "value": "7.4%",
+              "property_type": 5,
+              "value": "31",
               "times": 1
             },
             {
-              "property_type": 2,
-              "value": "239",
-              "times": 0
+              "property_type": 8,
+              "value": "37",
+              "times": 1
             },
             {
               "property_type": 22,
@@ -1036,8 +1036,8 @@
               "times": 0
             },
             {
-              "property_type": 9,
-              "value": "6.6%",
+              "property_type": 6,
+              "value": "4.7%",
               "times": 0
             }
           ]
@@ -1048,7 +1048,7 @@
           "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a0cf98d/c28506a99c203909248bf259774760c4.png",
           "pos": 4,
           "rarity": 5,
-          "level": 10,
+          "level": 12,
           "set": {
             "id": 2150461,
             "name": "Disenchantment in Deep Shadow",
@@ -1066,14 +1066,14 @@
           "pos_name": "Goblet of Eonothem",
           "main_property": {
             "property_type": 46,
-            "value": "26.8%",
+            "value": "30.8%",
             "times": 0
           },
           "sub_property_list": [
             {
               "property_type": 6,
-              "value": "4.7%",
-              "times": 0
+              "value": "8.7%",
+              "times": 1
             },
             {
               "property_type": 5,
@@ -1093,52 +1093,52 @@
           ]
         },
         {
-          "id": 45534,
-          "name": "Heavensent Crown",
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a0cf98d/9ddda9f5ce2a9b32318a2040598cc8f1.png",
+          "id": 32534,
+          "name": "Golden Troupe's Reward",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/0ce935ed4560fe809ef9334c344853f5.png",
           "pos": 5,
           "rarity": 5,
-          "level": 8,
+          "level": 12,
           "set": {
-            "id": 2150451,
-            "name": "Celestial Gift",
+            "id": 2150321,
+            "name": "Golden Troupe",
             "affixes": [
               {
                 "activation_number": 2,
-                "effect": "Energy Recharge +20%."
+                "effect": "Increases Elemental Skill DMG by 20%."
               },
               {
                 "activation_number": 4,
-                "effect": "If the equipping character has completed Witch's Homework, after they use an Elemental Skill, they gain \"Light's Guidance\" for 20s: All nearby party members gain a 20% Elemental DMG Bonus corresponding to the equipping character's Elemental Type. The equipping character can trigger this effect while off-field. DMG Bonuses provided by Artifact Sets with the same name do not stack.\\n· When your party has the Hexerei: Secret Rite effect, Light's Guidance is upgraded to \"Mortal Hymn\": All nearby party members gain a 40% Elemental DMG Bonus corresponding to both the equipping character and the current active party member's Elemental Type instead. If both characters have the same Elemental Type, these bonuses will not stack."
+                "effect": "Increases Elemental Skill DMG by 25%. Additionally, when not on the field, Elemental Skill DMG will be further increased by 25%. This effect will be cleared 2s after taking the field."
               }
             ]
           },
           "pos_name": "Circlet of Logos",
           "main_property": {
             "property_type": 20,
-            "value": "15.2%",
+            "value": "20.5%",
             "times": 0
           },
           "sub_property_list": [
             {
-              "property_type": 28,
-              "value": "42",
-              "times": 1
-            },
-            {
-              "property_type": 22,
-              "value": "6.2%",
-              "times": 0
-            },
-            {
-              "property_type": 2,
-              "value": "209",
-              "times": 0
-            },
-            {
               "property_type": 23,
-              "value": "12.3%",
-              "times": 1
+              "value": "5.8%",
+              "times": 0
+            },
+            {
+              "property_type": 9,
+              "value": "5.1%",
+              "times": 0
+            },
+            {
+              "property_type": 8,
+              "value": "23",
+              "times": 0
+            },
+            {
+              "property_type": 28,
+              "value": "84",
+              "times": 3
             }
           ]
         }
@@ -1216,32 +1216,32 @@
         {
           "property_type": 2000,
           "base": "11777",
-          "add": "3957",
-          "final": "15734"
+          "add": "4728",
+          "final": "16505"
         },
         {
           "property_type": 20,
-          "base": "44.7%",
+          "base": "53.1%",
           "add": "",
-          "final": "44.7%"
+          "final": "53.1%"
         },
         {
           "property_type": 2001,
           "base": "869",
-          "add": "258",
-          "final": "1128"
+          "add": "506",
+          "final": "1375"
         },
         {
           "property_type": 22,
-          "base": "136.8%",
+          "base": "136.0%",
           "add": "",
-          "final": "136.8%"
+          "final": "136.0%"
         },
         {
           "property_type": 2002,
           "base": "646",
-          "add": "86",
-          "final": "732"
+          "add": "114",
+          "final": "759"
         },
         {
           "property_type": 26,
@@ -1251,9 +1251,9 @@
         },
         {
           "property_type": 28,
-          "base": "89",
+          "base": "149",
           "add": "",
-          "final": "89"
+          "final": "149"
         },
         {
           "property_type": 27,
@@ -1263,41 +1263,41 @@
         },
         {
           "property_type": 46,
-          "base": "26.8%",
+          "base": "30.8%",
           "add": "",
-          "final": "26.8%"
+          "final": "30.8%"
         },
         {
           "property_type": 23,
-          "base": "153.3%",
+          "base": "151.0%",
           "add": "",
-          "final": "153.3%"
+          "final": "151.0%"
         }
       ],
       "base_properties": [
         {
           "property_type": 2000,
           "base": "11777",
-          "add": "3957",
-          "final": "15734"
+          "add": "4728",
+          "final": "16505"
         },
         {
           "property_type": 2001,
           "base": "869",
-          "add": "258",
-          "final": "1128"
+          "add": "506",
+          "final": "1375"
         },
         {
           "property_type": 2002,
           "base": "646",
-          "add": "86",
-          "final": "732"
+          "add": "114",
+          "final": "759"
         },
         {
           "property_type": 28,
-          "base": "89",
+          "base": "149",
           "add": "",
-          "final": "89"
+          "final": "149"
         },
         {
           "property_type": 999999,
@@ -1309,15 +1309,15 @@
       "extra_properties": [
         {
           "property_type": 20,
-          "base": "44.7%",
+          "base": "53.1%",
           "add": "",
-          "final": "44.7%"
+          "final": "53.1%"
         },
         {
           "property_type": 22,
-          "base": "136.8%",
+          "base": "136.0%",
           "add": "",
-          "final": "136.8%"
+          "final": "136.0%"
         },
         {
           "property_type": 26,
@@ -1333,9 +1333,9 @@
         },
         {
           "property_type": 23,
-          "base": "153.3%",
+          "base": "151.0%",
           "add": "",
-          "final": "153.3%"
+          "final": "151.0%"
         },
         {
           "property_type": 80,
@@ -1413,9 +1413,9 @@
         },
         {
           "property_type": 46,
-          "base": "26.8%",
+          "base": "30.8%",
           "add": "",
-          "final": "26.8%"
+          "final": "30.8%"
         },
         {
           "property_type": 56,
@@ -6611,7 +6611,7 @@
           "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/34b9935fadcb083f8b4db3c4fd915754.png",
           "pos": 3,
           "rarity": 5,
-          "level": 18,
+          "level": 20,
           "set": {
             "id": 2150011,
             "name": "Gladiator's Finale",
@@ -6629,7 +6629,7 @@
           "pos_name": "Sands of Eon",
           "main_property": {
             "property_type": 6,
-            "value": "42.7%",
+            "value": "46.6%",
             "times": 0
           },
           "sub_property_list": [
@@ -6640,8 +6640,8 @@
             },
             {
               "property_type": 8,
-              "value": "63",
-              "times": 2
+              "value": "79",
+              "times": 3
             },
             {
               "property_type": 2,
@@ -6847,8 +6847,8 @@
         {
           "property_type": 2001,
           "base": "823",
-          "add": "1458",
-          "final": "2282"
+          "add": "1490",
+          "final": "2314"
         },
         {
           "property_type": 22,
@@ -6859,8 +6859,8 @@
         {
           "property_type": 2002,
           "base": "683",
-          "add": "152",
-          "final": "835"
+          "add": "168",
+          "final": "851"
         },
         {
           "property_type": 26,
@@ -6903,14 +6903,14 @@
         {
           "property_type": 2001,
           "base": "823",
-          "add": "1458",
-          "final": "2282"
+          "add": "1490",
+          "final": "2314"
         },
         {
           "property_type": 2002,
           "base": "683",
-          "add": "152",
-          "final": "835"
+          "add": "168",
+          "final": "851"
         },
         {
           "property_type": 28,
@@ -7342,101 +7342,96 @@
       },
       "relics": [
         {
-          "id": 46544,
-          "name": "Iridescence That Ceased Amidst Glory",
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a0cf98d/06fa300aff19d3a5de4c4ce6048a5404.png",
+          "id": 40544,
+          "name": "Deep Gallery's Echoing Song",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67e3357c/7254abd4aa1d0d5ebd33f17f4ab0af83.png",
           "pos": 1,
           "rarity": 5,
-          "level": 12,
+          "level": 8,
           "set": {
-            "id": 2150461,
-            "name": "Disenchantment in Deep Shadow",
+            "id": 2150401,
+            "name": "Finale of the Deep Galleries",
             "affixes": [
               {
                 "activation_number": 2,
-                "effect": "ATK +18%."
+                "effect": "Cryo DMG Bonus +15%"
               },
               {
                 "activation_number": 4,
-                "effect": "Increases Superconduct Reaction DMG by 80% and Stellar-Conduct Reaction DMG by 40%. When the wielder attacks opponents affected by Superconduct or Stellar-Conduct, this attack's CRIT Rate is increased by 16%."
+                "effect": "When the equipping character has 0 Elemental Energy, Normal Attack DMG is increased by 60% and Elemental Burst DMG is increased by 60%. After the equipping character deals Normal Attack DMG, the aforementioned Elemental Burst effect will stop applying for 6s. After the equipping character deals Elemental Burst DMG, the aforementioned Normal Attack effect will stop applying for 6s. This effect can trigger even if the equipping character is off the field."
               }
             ]
           },
           "pos_name": "Flower of Life",
           "main_property": {
             "property_type": 2,
-            "value": "3155",
+            "value": "2342",
             "times": 0
           },
           "sub_property_list": [
             {
-              "property_type": 3,
-              "value": "11.1%",
-              "times": 1
+              "property_type": 6,
+              "value": "12.2%",
+              "times": 2
+            },
+            {
+              "property_type": 9,
+              "value": "6.6%",
+              "times": 0
+            },
+            {
+              "property_type": 22,
+              "value": "6.2%",
+              "times": 0
             },
             {
               "property_type": 5,
               "value": "19",
               "times": 0
-            },
-            {
-              "property_type": 8,
-              "value": "21",
-              "times": 0
-            },
-            {
-              "property_type": 20,
-              "value": "9.3%",
-              "times": 2
             }
           ]
         },
         {
-          "id": 31524,
-          "name": "Masterpiece's Overture",
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/cb025bb6ec2c1a00ee120de2bed4535b.png",
+          "id": 40523,
+          "name": "Deep Gallery's Distant Pact",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67e3357c/c7c0db3816392b3fb6096e02f3c88e14.png",
           "pos": 2,
           "rarity": 5,
-          "level": 8,
+          "level": 0,
           "set": {
-            "id": 2150311,
-            "name": "Marechaussee Hunter",
+            "id": 2150401,
+            "name": "Finale of the Deep Galleries",
             "affixes": [
               {
                 "activation_number": 2,
-                "effect": "Normal and Charged Attack DMG +15%"
+                "effect": "Cryo DMG Bonus +15%"
               },
               {
                 "activation_number": 4,
-                "effect": "When current HP increases or decreases, CRIT Rate will be increased by 12% for 5s. Max 3 stacks."
+                "effect": "When the equipping character has 0 Elemental Energy, Normal Attack DMG is increased by 60% and Elemental Burst DMG is increased by 60%. After the equipping character deals Normal Attack DMG, the aforementioned Elemental Burst effect will stop applying for 6s. After the equipping character deals Elemental Burst DMG, the aforementioned Normal Attack effect will stop applying for 6s. This effect can trigger even if the equipping character is off the field."
               }
             ]
           },
           "pos_name": "Plume of Death",
           "main_property": {
             "property_type": 5,
-            "value": "152",
+            "value": "47",
             "times": 0
           },
           "sub_property_list": [
             {
-              "property_type": 2,
-              "value": "478",
-              "times": 1
-            },
-            {
-              "property_type": 20,
-              "value": "3.9%",
+              "property_type": 8,
+              "value": "19",
               "times": 0
             },
             {
-              "property_type": 6,
-              "value": "8.7%",
-              "times": 1
+              "property_type": 9,
+              "value": "6.6%",
+              "times": 0
             },
             {
-              "property_type": 23,
-              "value": "6.5%",
+              "property_type": 2,
+              "value": "209",
               "times": 0
             }
           ]
@@ -7665,32 +7660,32 @@
         {
           "property_type": 2000,
           "base": "9501",
-          "add": "5558",
-          "final": "15059"
+          "add": "3423",
+          "final": "12924"
         },
         {
           "property_type": 20,
-          "base": "44.6%",
+          "base": "31.4%",
           "add": "",
-          "final": "44.6%"
+          "final": "31.4%"
         },
         {
           "property_type": 2001,
           "base": "864",
-          "add": "580",
-          "final": "1444"
+          "add": "505",
+          "final": "1369"
         },
         {
           "property_type": 22,
-          "base": "112.0%",
+          "base": "118.2%",
           "add": "",
-          "final": "112.0%"
+          "final": "118.2%"
         },
         {
           "property_type": 2002,
           "base": "617",
-          "add": "85",
-          "final": "701"
+          "add": "163",
+          "final": "780"
         },
         {
           "property_type": 26,
@@ -7712,35 +7707,35 @@
         },
         {
           "property_type": 46,
-          "base": "20.6%",
+          "base": "35.6%",
           "add": "",
-          "final": "20.6%"
+          "final": "35.6%"
         },
         {
           "property_type": 23,
-          "base": "111.7%",
+          "base": "105.2%",
           "add": "",
-          "final": "111.7%"
+          "final": "105.2%"
         }
       ],
       "base_properties": [
         {
           "property_type": 2000,
           "base": "9501",
-          "add": "5558",
-          "final": "15059"
+          "add": "3423",
+          "final": "12924"
         },
         {
           "property_type": 2001,
           "base": "864",
-          "add": "580",
-          "final": "1444"
+          "add": "505",
+          "final": "1369"
         },
         {
           "property_type": 2002,
           "base": "617",
-          "add": "85",
-          "final": "701"
+          "add": "163",
+          "final": "780"
         },
         {
           "property_type": 28,
@@ -7758,15 +7753,15 @@
       "extra_properties": [
         {
           "property_type": 20,
-          "base": "44.6%",
+          "base": "31.4%",
           "add": "",
-          "final": "44.6%"
+          "final": "31.4%"
         },
         {
           "property_type": 22,
-          "base": "112.0%",
+          "base": "118.2%",
           "add": "",
-          "final": "112.0%"
+          "final": "118.2%"
         },
         {
           "property_type": 26,
@@ -7782,9 +7777,9 @@
         },
         {
           "property_type": 23,
-          "base": "111.7%",
+          "base": "105.2%",
           "add": "",
-          "final": "111.7%"
+          "final": "105.2%"
         },
         {
           "property_type": 80,
@@ -7862,9 +7857,9 @@
         },
         {
           "property_type": 46,
-          "base": "20.6%",
+          "base": "35.6%",
           "add": "",
-          "final": "20.6%"
+          "final": "35.6%"
         },
         {
           "property_type": 56,
@@ -8219,51 +8214,51 @@
           ]
         },
         {
-          "id": 48524,
-          "name": "Foundryman's Observation",
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/6d43279928ae731e4199ff123ecd210e.png",
+          "id": 77523,
+          "name": "Bard's Arrow Feather",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/70e4bef4acbb4d4789923c3e546aeaf1.png",
           "pos": 2,
           "rarity": 5,
-          "level": 0,
+          "level": 8,
           "set": {
-            "id": 2150481,
-            "name": "Heart of the Furnace",
+            "id": 2150031,
+            "name": "Wanderer's Troupe",
             "affixes": [
               {
                 "activation_number": 2,
-                "effect": "ATK +18%."
+                "effect": "Increases Elemental Mastery by 80."
               },
               {
                 "activation_number": 4,
-                "effect": "Increases the equipping character's ATK by 12% for 12s when they trigger a Stellar Glimmer reaction or deal Stellar Glimmer reaction DMG. Also increases Stellar Glimmer reaction DMG dealt by all nearby party members by 50%. The above effects can trigger even when the equipping character is not on the field, and the DMG bonus from multiple Artifact Sets with the same name do not stack."
+                "effect": "Increases Charged Attack DMG by 35% if the character uses a Catalyst or a Bow."
               }
             ]
           },
           "pos_name": "Plume of Death",
           "main_property": {
             "property_type": 5,
-            "value": "47",
+            "value": "152",
             "times": 0
           },
           "sub_property_list": [
             {
+              "property_type": 22,
+              "value": "7.8%",
+              "times": 0
+            },
+            {
               "property_type": 6,
-              "value": "5.3%",
-              "times": 0
-            },
-            {
-              "property_type": 23,
-              "value": "4.5%",
-              "times": 0
-            },
-            {
-              "property_type": 3,
               "value": "4.1%",
               "times": 0
             },
             {
-              "property_type": 20,
-              "value": "3.9%",
+              "property_type": 3,
+              "value": "8.7%",
+              "times": 1
+            },
+            {
+              "property_type": 2,
+              "value": "209",
               "times": 0
             }
           ]
@@ -8493,26 +8488,26 @@
         {
           "property_type": 2000,
           "base": "11243",
-          "add": "5144",
-          "final": "16387"
+          "add": "5877",
+          "final": "17120"
         },
         {
           "property_type": 20,
-          "base": "32.1%",
+          "base": "28.2%",
           "add": "",
-          "final": "32.1%"
+          "final": "28.2%"
         },
         {
           "property_type": 2001,
           "base": "530",
-          "add": "671",
-          "final": "1200"
+          "add": "769",
+          "final": "1299"
         },
         {
           "property_type": 22,
-          "base": "66.6%",
+          "base": "74.4%",
           "add": "",
-          "final": "66.6%"
+          "final": "74.4%"
         },
         {
           "property_type": 2002,
@@ -8546,23 +8541,23 @@
         },
         {
           "property_type": 23,
-          "base": "112.8%",
+          "base": "108.3%",
           "add": "",
-          "final": "112.8%"
+          "final": "108.3%"
         }
       ],
       "base_properties": [
         {
           "property_type": 2000,
           "base": "11243",
-          "add": "5144",
-          "final": "16387"
+          "add": "5877",
+          "final": "17120"
         },
         {
           "property_type": 2001,
           "base": "530",
-          "add": "671",
-          "final": "1200"
+          "add": "769",
+          "final": "1299"
         },
         {
           "property_type": 2002,
@@ -8586,15 +8581,15 @@
       "extra_properties": [
         {
           "property_type": 20,
-          "base": "32.1%",
+          "base": "28.2%",
           "add": "",
-          "final": "32.1%"
+          "final": "28.2%"
         },
         {
           "property_type": 22,
-          "base": "66.6%",
+          "base": "74.4%",
           "add": "",
-          "final": "66.6%"
+          "final": "74.4%"
         },
         {
           "property_type": 26,
@@ -8610,9 +8605,9 @@
         },
         {
           "property_type": 23,
-          "base": "112.8%",
+          "base": "108.3%",
           "add": "",
-          "final": "112.8%"
+          "final": "108.3%"
         },
         {
           "property_type": 80,
@@ -9718,43 +9713,43 @@
         "fetter": 1,
         "level": 60,
         "rarity": 4,
-        "actived_constellation_num": 1,
+        "actived_constellation_num": 2,
         "image": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/image_7/ea2fee72f722bdb49324ec6335f4bc8e.png",
         "is_chosen": false,
         "side_icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba983/7b99f01a4934a5ea2d386e8afa4dcf01.png",
         "weapon_type": 13,
         "weapon": {
-          "id": 13407,
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/7db45b7a84bb80468aaf0f5f430e9bdc.png",
+          "id": 13502,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/32df7904999ca5913e0501847a6f57b0.png",
           "type": 13,
-          "rarity": 4,
-          "level": 70,
+          "rarity": 5,
+          "level": 20,
           "affix_level": 1,
-          "name": "Favonius Lance"
+          "name": "Skyward Spine"
         }
       },
       "weapon": {
-        "id": 13407,
-        "name": "Favonius Lance",
-        "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/7db45b7a84bb80468aaf0f5f430e9bdc.png",
+        "id": 13502,
+        "name": "Skyward Spine",
+        "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/32df7904999ca5913e0501847a6f57b0.png",
         "type": 13,
-        "rarity": 4,
-        "level": 70,
-        "promote_level": 5,
+        "rarity": 5,
+        "level": 20,
+        "promote_level": 1,
         "type_name": "Polearm",
-        "desc": "A polearm made in the style of the Knights of Favonius. Its shaft is straight, and its tip flows lightly like the wind.",
+        "desc": "A polearm that symbolizes Dvalin's firm resolve. The upright shaft of this weapon points towards the heavens, clad in the might of sky and wind.",
         "affix_level": 1,
         "main_property": {
           "property_type": 4,
           "base": "",
           "add": "",
-          "final": "455"
+          "final": "164"
         },
         "sub_property": {
           "property_type": 23,
           "base": "",
           "add": "",
-          "final": "25.2%"
+          "final": "14.1%"
         }
       },
       "relics": [
@@ -10021,7 +10016,7 @@
           "name": "Howl From Afar",
           "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba982/42c5b2bbcf0587b84aa2d650a84b6d85.png",
           "effect": "The duration of the Elemental Burst <color=#FFD780FF>Hunter's Advance</color> is extended by 6s.\\nAdditionally, each time {LINK#N11480002}<color=#FFD780FF>Tugarin</color>{/LINK} attacks the opponent, he will also apply the {LINK#N11480001}<color=#FFD780FF>Hunter's Mark</color>{/LINK} to a target. This effect does not activate existing <color=#FFD780FF>Hunter's Marks</color>.",
-          "is_actived": false,
+          "is_actived": true,
           "pos": 2,
           "is_enhanced": false,
           "enhanced_effect": "",
@@ -10082,15 +10077,15 @@
         },
         {
           "property_type": 20,
-          "base": "15.5%",
+          "base": "23.5%",
           "add": "",
-          "final": "15.5%"
+          "final": "23.5%"
         },
         {
           "property_type": 2001,
-          "base": "630",
-          "add": "583",
-          "final": "1213"
+          "base": "339",
+          "add": "384",
+          "final": "723"
         },
         {
           "property_type": 22,
@@ -10130,9 +10125,9 @@
         },
         {
           "property_type": 23,
-          "base": "174.3%",
+          "base": "163.2%",
           "add": "",
-          "final": "174.3%"
+          "final": "163.2%"
         }
       ],
       "base_properties": [
@@ -10144,9 +10139,9 @@
         },
         {
           "property_type": 2001,
-          "base": "630",
-          "add": "583",
-          "final": "1213"
+          "base": "339",
+          "add": "384",
+          "final": "723"
         },
         {
           "property_type": 2002,
@@ -10170,9 +10165,9 @@
       "extra_properties": [
         {
           "property_type": 20,
-          "base": "15.5%",
+          "base": "23.5%",
           "add": "",
-          "final": "15.5%"
+          "final": "23.5%"
         },
         {
           "property_type": 22,
@@ -10194,9 +10189,9 @@
         },
         {
           "property_type": 23,
-          "base": "174.3%",
+          "base": "163.2%",
           "add": "",
-          "final": "174.3%"
+          "final": "163.2%"
         },
         {
           "property_type": 80,
@@ -10526,7 +10521,7 @@
         "fetter": 4,
         "level": 60,
         "rarity": 4,
-        "actived_constellation_num": 0,
+        "actived_constellation_num": 4,
         "image": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/image_7/d6cfdc6183ec1465fef3261baeba31f0.png",
         "is_chosen": false,
         "side_icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f727/9bc7734e2c50399b56e3ad152d71d159.png",
@@ -10813,7 +10808,7 @@
           "name": "Clustered Vacuum Field",
           "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f721/7a12f2e11701bbf205d37d60a35fc2c4.png",
           "effect": "<color=#FFD780FF>Astable Anemohypostasis Creation - 6308</color> gains 1 additional charge.",
-          "is_actived": false,
+          "is_actived": true,
           "pos": 1,
           "is_enhanced": false,
           "enhanced_effect": "",
@@ -10824,7 +10819,7 @@
           "name": "Beth: Unbound Form",
           "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f721/55b97397635a6a23d6682dd791916440.png",
           "effect": "The duration of <color=#FFD780FF>Forbidden Creation - Isomer 75 / Type II</color> is increased by 2s.",
-          "is_actived": false,
+          "is_actived": true,
           "pos": 2,
           "is_enhanced": false,
           "enhanced_effect": "",
@@ -10835,7 +10830,7 @@
           "name": "Flawless Alchemistress",
           "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f721/15f0087a641ca723e0829aec2673f0c8.png",
           "effect": "Increases the Level of <color=#FFD780FF>Astable Anemohypostasis Creation - 6308</color> by 3.\\nMaximum upgrade level is 15.",
-          "is_actived": false,
+          "is_actived": true,
           "pos": 3,
           "is_enhanced": false,
           "enhanced_effect": "",
@@ -10846,7 +10841,7 @@
           "name": "Alchemania",
           "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f721/e740b424862089b432eeb4326cb4d46e.png",
           "effect": "Sucrose will reduce the CD of <color=#FFD780FF>Astable Anemohypostasis Creation - 6308</color> by 1-7s for every 7 Normal or Charged Attack hits she scores against opponents.\\nOne hit may be counted every 0.1s.",
-          "is_actived": false,
+          "is_actived": true,
           "pos": 4,
           "is_enhanced": false,
           "enhanced_effect": "",
@@ -11164,12 +11159,12 @@
         {
           "skill_id": 10432,
           "skill_type": 1,
-          "level": 3,
+          "level": 6,
           "desc": "Creates a small Wind Spirit that pulls opponents and objects towards its location, launches opponents within its AoE, and deals <color=#80FFD7FF>Anemo DMG</color>.\\n\\n<i>This is a little embarrassing, but though the elemental lifeforms birthed through this procedure dissipate very rapidly, they are incredibly useful when adventuring. Even failed experiments can have practical applications.</i>",
           "skill_affix_list": [
             {
               "name": "Skill DMG",
-              "value": "243%"
+              "value": "296%"
             },
             {
               "name": "CD",
@@ -24012,7 +24007,7 @@
         "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6aea6776/a024f93489bf998b23dd8a41746bbc17.png",
         "name": "Mitya",
         "element": "Electro",
-        "fetter": 6,
+        "fetter": 8,
         "level": 90,
         "rarity": 5,
         "actived_constellation_num": 1,
@@ -24106,11 +24101,11 @@
           ]
         },
         {
-          "id": 21422,
+          "id": 21523,
           "name": "Feather of Judgment",
           "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/f6c8890ea69ba66c882603f03ea20322.png",
           "pos": 2,
-          "rarity": 4,
+          "rarity": 5,
           "level": 16,
           "set": {
             "id": 2150261,
@@ -24129,28 +24124,28 @@
           "pos_name": "Plume of Death",
           "main_property": {
             "property_type": 5,
-            "value": "232",
+            "value": "258",
             "times": 0
           },
           "sub_property_list": [
             {
-              "property_type": 22,
-              "value": "10.0%",
-              "times": 1
-            },
-            {
               "property_type": 3,
-              "value": "4.2%",
+              "value": "4.7%",
               "times": 0
             },
             {
-              "property_type": 2,
-              "value": "167",
+              "property_type": 9,
+              "value": "5.1%",
               "times": 0
             },
             {
               "property_type": 20,
-              "value": "5.9%",
+              "value": "10.1%",
+              "times": 2
+            },
+            {
+              "property_type": 28,
+              "value": "42",
               "times": 1
             }
           ]
@@ -24379,32 +24374,32 @@
         {
           "property_type": 2000,
           "base": "11634",
-          "add": "6824",
-          "final": "18457"
+          "add": "6710",
+          "final": "18343"
         },
         {
           "property_type": 20,
-          "base": "48.2%",
+          "base": "52.4%",
           "add": "",
-          "final": "48.2%"
+          "final": "52.4%"
         },
         {
           "property_type": 2001,
           "base": "805",
-          "add": "449",
-          "final": "1254"
+          "add": "475",
+          "final": "1280"
         },
         {
           "property_type": 22,
-          "base": "240.3%",
+          "base": "230.3%",
           "add": "",
-          "final": "240.3%"
+          "final": "230.3%"
         },
         {
           "property_type": 2002,
           "base": "792",
-          "add": "255",
-          "final": "1047"
+          "add": "296",
+          "final": "1087"
         },
         {
           "property_type": 26,
@@ -24414,9 +24409,9 @@
         },
         {
           "property_type": 28,
-          "base": "646",
+          "base": "688",
           "add": "",
-          "final": "646"
+          "final": "688"
         },
         {
           "property_type": 27,
@@ -24441,26 +24436,26 @@
         {
           "property_type": 2000,
           "base": "11634",
-          "add": "6824",
-          "final": "18457"
+          "add": "6710",
+          "final": "18343"
         },
         {
           "property_type": 2001,
           "base": "805",
-          "add": "449",
-          "final": "1254"
+          "add": "475",
+          "final": "1280"
         },
         {
           "property_type": 2002,
           "base": "792",
-          "add": "255",
-          "final": "1047"
+          "add": "296",
+          "final": "1087"
         },
         {
           "property_type": 28,
-          "base": "646",
+          "base": "688",
           "add": "",
-          "final": "646"
+          "final": "688"
         },
         {
           "property_type": 999999,
@@ -24472,15 +24467,15 @@
       "extra_properties": [
         {
           "property_type": 20,
-          "base": "48.2%",
+          "base": "52.4%",
           "add": "",
-          "final": "48.2%"
+          "final": "52.4%"
         },
         {
           "property_type": 22,
-          "base": "240.3%",
+          "base": "230.3%",
           "add": "",
-          "final": "240.3%"
+          "final": "230.3%"
         },
         {
           "property_type": 26,
@@ -24667,28 +24662,28 @@
         {
           "skill_id": 11362,
           "skill_type": 1,
-          "level": 7,
+          "level": 8,
           "desc": "Conducts a theoretically relatively safe experiment at a theoretically relatively safe yield, dealing <color=#FFACFFFF>AoE Electro DMG</color> and creating a <color=#FFD780FF>{LINK#N11360002}Detection Core{/LINK}</color> in different ways depending on whether the Skill is tapped or held.\\n\\nTapping the Elemental Skill <color=#FFD780FF>Principle: Variable Detection</color> again within 6s after using it changes the <color=#FFD780FF>Detection Core</color>'s state. The Detection Core's state can be changed in this way every 1.5s.",
           "skill_affix_list": [
             {
               "name": "Tap Skill DMG",
-              "value": "136.1%"
+              "value": "145.2%"
             },
             {
               "name": "Hold Skill DMG",
-              "value": "194.4%"
+              "value": "207.4%"
             },
             {
               "name": "Steady State Core DMG",
-              "value": "108.0%"
+              "value": "115.2%"
             },
             {
               "name": "Steady State Core Gradient Beacon Consumption DMG",
-              "value": "120.0% Elemental Mastery"
+              "value": "128.0% Elemental Mastery"
             },
             {
               "name": "Steady State Core Detonation DMG",
-              "value": "138.0% Elemental Mastery/Beacon"
+              "value": "147.2% Elemental Mastery/Beacon"
             },
             {
               "name": "Detection Core Duration",
@@ -24855,7 +24850,7 @@
         "type": 1,
         "rarity": 5,
         "level": 70,
-        "promote_level": 4,
+        "promote_level": 5,
         "type_name": "Sword",
         "desc": "A scepter around which swirls pure water. In days long past, it once symbolized the highest authority over the seas.",
         "affix_level": 1,
@@ -24863,7 +24858,7 @@
           "property_type": 4,
           "base": "",
           "add": "",
-          "final": "408"
+          "final": "439"
         },
         "sub_property": {
           "property_type": 22,
@@ -24924,11 +24919,11 @@
           ]
         },
         {
-          "id": 32423,
+          "id": 32523,
           "name": "Golden Bird's Shedding",
           "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/602ca7b9fb450ee7df76b2d2ecbfb18e.png",
           "pos": 2,
-          "rarity": 4,
+          "rarity": 5,
           "level": 8,
           "set": {
             "id": 2150321,
@@ -24947,39 +24942,89 @@
           "pos_name": "Plume of Death",
           "main_property": {
             "property_type": 5,
-            "value": "137",
+            "value": "152",
             "times": 0
           },
           "sub_property_list": [
             {
-              "property_type": 3,
-              "value": "4.2%",
-              "times": 0
-            },
-            {
-              "property_type": 2,
-              "value": "406",
-              "times": 1
-            },
-            {
-              "property_type": 28,
-              "value": "19",
+              "property_type": 23,
+              "value": "4.5%",
               "times": 0
             },
             {
               "property_type": 22,
-              "value": "5.6%",
+              "value": "7.8%",
+              "times": 0
+            },
+            {
+              "property_type": 8,
+              "value": "23",
+              "times": 0
+            },
+            {
+              "property_type": 20,
+              "value": "5.4%",
+              "times": 1
+            }
+          ]
+        },
+        {
+          "id": 75553,
+          "name": "Gladiator's Longing",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/34b9935fadcb083f8b4db3c4fd915754.png",
+          "pos": 3,
+          "rarity": 5,
+          "level": 8,
+          "set": {
+            "id": 2150011,
+            "name": "Gladiator's Finale",
+            "affixes": [
+              {
+                "activation_number": 2,
+                "effect": "ATK +18%."
+              },
+              {
+                "activation_number": 4,
+                "effect": "If the wielder of this artifact set uses a Sword, Claymore or Polearm, increases their Normal Attack DMG by 35%."
+              }
+            ]
+          },
+          "pos_name": "Sands of Eon",
+          "main_property": {
+            "property_type": 23,
+            "value": "25.4%",
+            "times": 0
+          },
+          "sub_property_list": [
+            {
+              "property_type": 20,
+              "value": "7.4%",
+              "times": 1
+            },
+            {
+              "property_type": 2,
+              "value": "239",
+              "times": 0
+            },
+            {
+              "property_type": 22,
+              "value": "7.0%",
+              "times": 0
+            },
+            {
+              "property_type": 9,
+              "value": "6.6%",
               "times": 0
             }
           ]
         },
         {
-          "id": 32553,
-          "name": "Golden Era's Prelude",
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/623e4ec8f219b8ba5c198444a61ca224.png",
-          "pos": 3,
+          "id": 32514,
+          "name": "Golden Night's Bustle",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/aa223ffb8c29f412b724ce5c7979371a.png",
+          "pos": 4,
           "rarity": 5,
-          "level": 8,
+          "level": 4,
           "set": {
             "id": 2150321,
             "name": "Golden Troupe",
@@ -24994,81 +25039,31 @@
               }
             ]
           },
-          "pos_name": "Sands of Eon",
-          "main_property": {
-            "property_type": 3,
-            "value": "22.8%",
-            "times": 0
-          },
-          "sub_property_list": [
-            {
-              "property_type": 23,
-              "value": "5.2%",
-              "times": 0
-            },
-            {
-              "property_type": 22,
-              "value": "5.4%",
-              "times": 0
-            },
-            {
-              "property_type": 8,
-              "value": "39",
-              "times": 1
-            },
-            {
-              "property_type": 2,
-              "value": "269",
-              "times": 0
-            }
-          ]
-        },
-        {
-          "id": 47513,
-          "name": "Chalice of Your Blood and Sorrow",
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/d653c3aa684c882bbf09757f695ab533.png",
-          "pos": 4,
-          "rarity": 5,
-          "level": 8,
-          "set": {
-            "id": 2150471,
-            "name": "Scarlet Proof",
-            "affixes": [
-              {
-                "activation_number": 2,
-                "effect": "ATK +18%."
-              },
-              {
-                "activation_number": 4,
-                "effect": "Increases the equipping character's CRIT Rate by 16%, and their Stellar Swirl reaction DMG dealt by 40%, for 10s after they trigger a Stellar Swirl reaction."
-              }
-            ]
-          },
           "pos_name": "Goblet of Eonothem",
           "main_property": {
             "property_type": 3,
-            "value": "22.8%",
+            "value": "14.9%",
             "times": 0
           },
           "sub_property_list": [
             {
-              "property_type": 6,
-              "value": "4.1%",
+              "property_type": 5,
+              "value": "35",
+              "times": 1
+            },
+            {
+              "property_type": 9,
+              "value": "5.8%",
               "times": 0
             },
             {
-              "property_type": 28,
-              "value": "16",
+              "property_type": 2,
+              "value": "239",
               "times": 0
             },
             {
               "property_type": 22,
-              "value": "10.9%",
-              "times": 1
-            },
-            {
-              "property_type": 23,
-              "value": "4.5%",
+              "value": "6.2%",
               "times": 0
             }
           ]
@@ -25197,32 +25192,32 @@
         {
           "property_type": 2000,
           "base": "13505",
-          "add": "10183",
-          "final": "23688"
+          "add": "5273",
+          "final": "18778"
         },
         {
           "property_type": 20,
-          "base": "19.4%",
+          "base": "32.2%",
           "add": "",
-          "final": "19.4%"
+          "final": "32.2%"
         },
         {
           "property_type": 2001,
-          "base": "623",
-          "add": "232",
-          "final": "855"
+          "base": "654",
+          "add": "259",
+          "final": "914"
         },
         {
           "property_type": 22,
-          "base": "178.2%",
+          "base": "177.3%",
           "add": "",
-          "final": "178.2%"
+          "final": "177.3%"
         },
         {
           "property_type": 2002,
           "base": "614",
-          "add": "54",
-          "final": "668"
+          "add": "114",
+          "final": "728"
         },
         {
           "property_type": 26,
@@ -25232,9 +25227,9 @@
         },
         {
           "property_type": 28,
-          "base": "79",
+          "base": "44",
           "add": "",
-          "final": "79"
+          "final": "44"
         },
         {
           "property_type": 27,
@@ -25250,35 +25245,35 @@
         },
         {
           "property_type": 23,
-          "base": "114.4%",
+          "base": "134.6%",
           "add": "",
-          "final": "114.4%"
+          "final": "134.6%"
         }
       ],
       "base_properties": [
         {
           "property_type": 2000,
           "base": "13505",
-          "add": "10183",
-          "final": "23688"
+          "add": "5273",
+          "final": "18778"
         },
         {
           "property_type": 2001,
-          "base": "623",
-          "add": "232",
-          "final": "855"
+          "base": "654",
+          "add": "259",
+          "final": "914"
         },
         {
           "property_type": 2002,
           "base": "614",
-          "add": "54",
-          "final": "668"
+          "add": "114",
+          "final": "728"
         },
         {
           "property_type": 28,
-          "base": "79",
+          "base": "44",
           "add": "",
-          "final": "79"
+          "final": "44"
         },
         {
           "property_type": 999999,
@@ -25290,15 +25285,15 @@
       "extra_properties": [
         {
           "property_type": 20,
-          "base": "19.4%",
+          "base": "32.2%",
           "add": "",
-          "final": "19.4%"
+          "final": "32.2%"
         },
         {
           "property_type": 22,
-          "base": "178.2%",
+          "base": "177.3%",
           "add": "",
-          "final": "178.2%"
+          "final": "177.3%"
         },
         {
           "property_type": 26,
@@ -25314,9 +25309,9 @@
         },
         {
           "property_type": 23,
-          "base": "114.4%",
+          "base": "134.6%",
           "add": "",
-          "final": "114.4%"
+          "final": "134.6%"
         },
         {
           "property_type": 80,
@@ -32626,37 +32621,37 @@
         "side_icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f727/2964c67bb9181d96e02695a1fc4f5bf9.png",
         "weapon_type": 13,
         "weapon": {
-          "id": 13502,
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/32df7904999ca5913e0501847a6f57b0.png",
+          "id": 13407,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/7db45b7a84bb80468aaf0f5f430e9bdc.png",
           "type": 13,
-          "rarity": 5,
-          "level": 19,
+          "rarity": 4,
+          "level": 70,
           "affix_level": 1,
-          "name": "Skyward Spine"
+          "name": "Favonius Lance"
         }
       },
       "weapon": {
-        "id": 13502,
-        "name": "Skyward Spine",
-        "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/32df7904999ca5913e0501847a6f57b0.png",
+        "id": 13407,
+        "name": "Favonius Lance",
+        "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/7db45b7a84bb80468aaf0f5f430e9bdc.png",
         "type": 13,
-        "rarity": 5,
-        "level": 19,
-        "promote_level": 0,
+        "rarity": 4,
+        "level": 70,
+        "promote_level": 5,
         "type_name": "Polearm",
-        "desc": "A polearm that symbolizes Dvalin's firm resolve. The upright shaft of this weapon points towards the heavens, clad in the might of sky and wind.",
+        "desc": "A polearm made in the style of the Knights of Favonius. Its shaft is straight, and its tip flows lightly like the wind.",
         "affix_level": 1,
         "main_property": {
           "property_type": 4,
           "base": "",
           "add": "",
-          "final": "129"
+          "final": "455"
         },
         "sub_property": {
           "property_type": 23,
           "base": "",
           "add": "",
-          "final": "12.5%"
+          "final": "25.2%"
         }
       },
       "relics": [
@@ -32990,15 +32985,15 @@
         },
         {
           "property_type": 20,
-          "base": "17.7%",
+          "base": "9.7%",
           "add": "",
-          "final": "17.7%"
+          "final": "9.7%"
         },
         {
           "property_type": 2001,
-          "base": "287",
-          "add": "228",
-          "final": "515"
+          "base": "613",
+          "add": "317",
+          "final": "930"
         },
         {
           "property_type": 22,
@@ -33038,9 +33033,9 @@
         },
         {
           "property_type": 23,
-          "base": "140.1%",
+          "base": "152.9%",
           "add": "",
-          "final": "140.1%"
+          "final": "152.9%"
         }
       ],
       "base_properties": [
@@ -33052,9 +33047,9 @@
         },
         {
           "property_type": 2001,
-          "base": "287",
-          "add": "228",
-          "final": "515"
+          "base": "613",
+          "add": "317",
+          "final": "930"
         },
         {
           "property_type": 2002,
@@ -33078,9 +33073,9 @@
       "extra_properties": [
         {
           "property_type": 20,
-          "base": "17.7%",
+          "base": "9.7%",
           "add": "",
-          "final": "17.7%"
+          "final": "9.7%"
         },
         {
           "property_type": 22,
@@ -33102,9 +33097,9 @@
         },
         {
           "property_type": 23,
-          "base": "140.1%",
+          "base": "152.9%",
           "add": "",
-          "final": "140.1%"
+          "final": "152.9%"
         },
         {
           "property_type": 80,
@@ -37630,6 +37625,1945 @@
             20,
             22,
             6
+          ]
+        },
+        "custom_properties": null,
+        "has_set_recommend_prop": false
+      },
+      "weapon_skin": null,
+      "unlock_tps": false
+    },
+    {
+      "base": {
+        "id": 10000149,
+        "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6b21d489/20546c8ac9640ef7a6028c7619670c73.png",
+        "name": "Anastasya",
+        "element": "Cryo",
+        "fetter": 1,
+        "level": 50,
+        "rarity": 5,
+        "actived_constellation_num": 1,
+        "image": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/image_7/4da93448473869daaa5c9f5abae8ce2a.png",
+        "is_chosen": false,
+        "side_icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6b21d49d/be12b1b4bb72cced62524ecd9293ca19.png",
+        "weapon_type": 12,
+        "weapon": {
+          "id": 15401,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/f0b8edcc330cd9de1dcf97eccb20cbaf.png",
+          "type": 12,
+          "rarity": 4,
+          "level": 50,
+          "affix_level": 1,
+          "name": "Favonius Warbow"
+        }
+      },
+      "weapon": {
+        "id": 15401,
+        "name": "Favonius Warbow",
+        "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/f0b8edcc330cd9de1dcf97eccb20cbaf.png",
+        "type": 12,
+        "rarity": 4,
+        "level": 50,
+        "promote_level": 3,
+        "type_name": "Bow",
+        "desc": "A standard-issue recurve bow of the Knights of Favonius. Only the best archers can unleash its full potential.",
+        "affix_level": 1,
+        "main_property": {
+          "property_type": 4,
+          "base": "",
+          "add": "",
+          "final": "264"
+        },
+        "sub_property": {
+          "property_type": 23,
+          "base": "",
+          "add": "",
+          "final": "39.7%"
+        }
+      },
+      "relics": [
+        {
+          "id": 46543,
+          "name": "Iridescence That Ceased Amidst Glory",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a0cf98d/06fa300aff19d3a5de4c4ce6048a5404.png",
+          "pos": 1,
+          "rarity": 5,
+          "level": 14,
+          "set": {
+            "id": 2150461,
+            "name": "Disenchantment in Deep Shadow",
+            "affixes": [
+              {
+                "activation_number": 2,
+                "effect": "ATK +18%."
+              },
+              {
+                "activation_number": 4,
+                "effect": "Increases Superconduct Reaction DMG by 80% and Stellar-Conduct Reaction DMG by 40%. When the wielder attacks opponents affected by Superconduct or Stellar-Conduct, this attack's CRIT Rate is increased by 16%."
+              }
+            ]
+          },
+          "pos_name": "Flower of Life",
+          "main_property": {
+            "property_type": 2,
+            "value": "3561",
+            "times": 0
+          },
+          "sub_property_list": [
+            {
+              "property_type": 23,
+              "value": "11.7%",
+              "times": 1
+            },
+            {
+              "property_type": 9,
+              "value": "13.1%",
+              "times": 1
+            },
+            {
+              "property_type": 20,
+              "value": "2.7%",
+              "times": 0
+            },
+            {
+              "property_type": 28,
+              "value": "21",
+              "times": 0
+            }
+          ]
+        },
+        {
+          "id": 46523,
+          "name": "Sharpness That Ceased Upon Wondrous Creation",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a0cf98d/78cfacac47588a8472a40d5c411b4b6d.png",
+          "pos": 2,
+          "rarity": 5,
+          "level": 0,
+          "set": {
+            "id": 2150461,
+            "name": "Disenchantment in Deep Shadow",
+            "affixes": [
+              {
+                "activation_number": 2,
+                "effect": "ATK +18%."
+              },
+              {
+                "activation_number": 4,
+                "effect": "Increases Superconduct Reaction DMG by 80% and Stellar-Conduct Reaction DMG by 40%. When the wielder attacks opponents affected by Superconduct or Stellar-Conduct, this attack's CRIT Rate is increased by 16%."
+              }
+            ]
+          },
+          "pos_name": "Plume of Death",
+          "main_property": {
+            "property_type": 5,
+            "value": "47",
+            "times": 0
+          },
+          "sub_property_list": [
+            {
+              "property_type": 2,
+              "value": "299",
+              "times": 0
+            },
+            {
+              "property_type": 20,
+              "value": "3.5%",
+              "times": 0
+            },
+            {
+              "property_type": 9,
+              "value": "5.8%",
+              "times": 0
+            }
+          ]
+        },
+        {
+          "id": 46553,
+          "name": "Moment That Ceased Upon Waking From Grand Dreams",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a0cf98d/fb048f9cd39a2dcec3caf61eeba5da3a.png",
+          "pos": 3,
+          "rarity": 5,
+          "level": 20,
+          "set": {
+            "id": 2150461,
+            "name": "Disenchantment in Deep Shadow",
+            "affixes": [
+              {
+                "activation_number": 2,
+                "effect": "ATK +18%."
+              },
+              {
+                "activation_number": 4,
+                "effect": "Increases Superconduct Reaction DMG by 80% and Stellar-Conduct Reaction DMG by 40%. When the wielder attacks opponents affected by Superconduct or Stellar-Conduct, this attack's CRIT Rate is increased by 16%."
+              }
+            ]
+          },
+          "pos_name": "Sands of Eon",
+          "main_property": {
+            "property_type": 6,
+            "value": "46.6%",
+            "times": 0
+          },
+          "sub_property_list": [
+            {
+              "property_type": 5,
+              "value": "47",
+              "times": 2
+            },
+            {
+              "property_type": 8,
+              "value": "35",
+              "times": 1
+            },
+            {
+              "property_type": 20,
+              "value": "3.1%",
+              "times": 0
+            },
+            {
+              "property_type": 28,
+              "value": "44",
+              "times": 1
+            }
+          ]
+        },
+        {
+          "id": 43513,
+          "name": "Moonlit Offering's Libation",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6966dc8c/21e57db986ee92926afef6d4591b8833.png",
+          "pos": 4,
+          "rarity": 5,
+          "level": 6,
+          "set": {
+            "id": 2150431,
+            "name": "Aubade of Morningstar and Moon",
+            "affixes": [
+              {
+                "activation_number": 2,
+                "effect": "Increases Elemental Mastery by 80."
+              },
+              {
+                "activation_number": 4,
+                "effect": "When the equipping character is off-field, Lunar Reaction DMG is increased by 20%. When the party's Moonsign Level is at least Ascendant Gleam, Lunar Reaction DMG will be further increased by 40%. This effect will disappear after the equipping character is active for 3s."
+              }
+            ]
+          },
+          "pos_name": "Goblet of Eonothem",
+          "main_property": {
+            "property_type": 6,
+            "value": "18.9%",
+            "times": 0
+          },
+          "sub_property_list": [
+            {
+              "property_type": 5,
+              "value": "18",
+              "times": 0
+            },
+            {
+              "property_type": 8,
+              "value": "19",
+              "times": 0
+            },
+            {
+              "property_type": 2,
+              "value": "299",
+              "times": 0
+            },
+            {
+              "property_type": 28,
+              "value": "23",
+              "times": 0
+            }
+          ]
+        },
+        {
+          "id": 46432,
+          "name": "Pendulum That Ceased Amidst a Great Fall",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a0cf98d/96ccb9bdc03619c89825dd424fb8312e.png",
+          "pos": 5,
+          "rarity": 4,
+          "level": 0,
+          "set": {
+            "id": 2150461,
+            "name": "Disenchantment in Deep Shadow",
+            "affixes": [
+              {
+                "activation_number": 2,
+                "effect": "ATK +18%."
+              },
+              {
+                "activation_number": 4,
+                "effect": "Increases Superconduct Reaction DMG by 80% and Stellar-Conduct Reaction DMG by 40%. When the wielder attacks opponents affected by Superconduct or Stellar-Conduct, this attack's CRIT Rate is increased by 16%."
+              }
+            ]
+          },
+          "pos_name": "Circlet of Logos",
+          "main_property": {
+            "property_type": 22,
+            "value": "8.4%",
+            "times": 0
+          },
+          "sub_property_list": [
+            {
+              "property_type": 20,
+              "value": "2.8%",
+              "times": 0
+            },
+            {
+              "property_type": 9,
+              "value": "5.8%",
+              "times": 0
+            }
+          ]
+        }
+      ],
+      "constellations": [
+        {
+          "id": 1491,
+          "name": "To Years Past, To Hearts Still Alight",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6b21d49c/14ce52e246ee627d18ad6936c421de28.png",
+          "effect": "The Ascension Passive {LINK#P1492101}<color=#FFD780FF>The Radiant Reign of Night</color>{/LINK} is enhanced: <color=#FFD780FF>Accolades</color> also increase the ATK of <color=#99FFFFFF>Cryo</color> characters by 15% and the Elemental Mastery of characters of other Elemental Types by 60.\\nAdditionally, when a character is {LINK#N11490002}<color=#FFD780FF>Sealed</color>{/LINK}, the equal division of <color=#FFD780FF>Accolades</color> will not cause the sharing characters' <color=#FFD780FF>Accolades</color> to be dispelled. When Anastasya is <color=#FFD780FF>Sealed</color>, the <color=#FFD780FF>Accolades</color> split equally between each of the other characters will provide 300% of their original bonuses.",
+          "is_actived": true,
+          "pos": 1,
+          "is_enhanced": false,
+          "enhanced_effect": "",
+          "can_enhanced": false
+        },
+        {
+          "id": 1492,
+          "name": "To Winter, All Who Taste Its Bite",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6b21d49c/3c3d14f8aebf73e1e872e83e6d7202c8.png",
+          "effect": "After Anastasya uses her Elemental Skill, <color=#FFD780FF>Polestar's Divine Judgment</color>, the following effects apply based on her current Blessing:\\n·<color=#FFD780FF>Love</color>: The CRIT DMG of Stellar Glimmer Reaction DMG dealt by all nearby party members is increased by 50% for 30s;\\n·<color=#FFD780FF>Honor</color>: DMG dealt by Anastasya's Normal Attacks, Elemental Burst <color=#FFD780FF>The Evernight Yields to Dawn</color>, and special Unsealing Elemental Skill {LINK#N11490004}<color=#FFD780FF>Palestar Edict: Doom</color>{/LINK} is increased to 130% of the original for 15s.\\n\\nAdditionally, Stellar Glimmer Reaction DMG dealt by all nearby party members is {LINK#N11190007}<color=#FFD780FF>Elevated</color>{/LINK} by 5%.",
+          "is_actived": false,
+          "pos": 2,
+          "is_enhanced": false,
+          "enhanced_effect": "",
+          "can_enhanced": false
+        },
+        {
+          "id": 1493,
+          "name": "To White Nights, Set Our Grief Afire",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6b21d49c/6762e507081734cefb58dff9d2bc9e03.png",
+          "effect": "Increases the Level of the Elemental Burst <color=#FFD780FF>{LINK#S11495}To the New World{/LINK}</color> by 3.\\nMaximum upgrade level is 15.",
+          "is_actived": false,
+          "pos": 3,
+          "is_enhanced": false,
+          "enhanced_effect": "",
+          "can_enhanced": false
+        },
+        {
+          "id": 1494,
+          "name": "To Tyrants, Sing The Rebel's Choir",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6b21d49c/3361761444160287deea5d477c204bbf.png",
+          "effect": "Enhances <color=#FFD780FF>{LINK#P1492101}Accolades{/LINK}{LINK#T1491}{/LINK}</color>, increasing CRIT DMG, ATK, and Elemental Mastery bonuses to 130% of their original values.",
+          "is_actived": false,
+          "pos": 4,
+          "is_enhanced": false,
+          "enhanced_effect": "",
+          "can_enhanced": false
+        },
+        {
+          "id": 1495,
+          "name": "March On, Till Rot's Last Ember Dies",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6b21d49c/a21feb552855a2c7689c99045a4a8a1e.png",
+          "effect": "Increases the Level of <color=#FFD780FF>{LINK#S11492}Polestar's Divine Judgment{/LINK}</color> by 3.\\nMaximum upgrade level is 15.",
+          "is_actived": false,
+          "pos": 5,
+          "is_enhanced": false,
+          "enhanced_effect": "",
+          "can_enhanced": false
+        },
+        {
+          "id": 1496,
+          "name": "Look Up, a Dawn Unstained Shall Rise",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6b21d49c/cc8553332c3f4099136ecd5bc1306ed3.png",
+          "effect": "After Anastasya uses her Elemental Skill, <color=#FFD780FF>Polestar's Divine Judgment</color>, the following effects apply based on her current Blessing:\\n·<color=#FFD780FF>Love</color>: The next time another character is switched onto the field, an effect equivalent to {LINK#N11490003}<color=#FFD780FF>Palestar Edict: Triumph</color>{/LINK} will be triggered, dealing 200% of its original DMG. Additionally, Stellar Glimmer Reaction DMG dealt by all nearby party members is <color=#FFD780FF>Elevated</color> by 10%;\\n·<color=#FFD780FF>Honor</color>: The next time the Elemental Skill is tapped, an effect equivalent to the third attack of {LINK#N11490004}<color=#FFD780FF>Palestar Edict: Doom</color>{/LINK} will be triggered, dealing 250% of its original DMG. If the other party members are not {LINK#N11490002}<color=#FFD780FF>Sealed</color>{/LINK}, Anastasya is considered to possess the {LINK#P1492101}<color=#FFD780FF>Accolades</color>{/LINK} of all party members for this attack. The above effects are removed when other party members' <color=#FFD780FF>Sealed</color> status ends. Additionally, Stellar Glimmer Reaction DMG dealt by Anastasya is {LINK#N11190007}<color=#FFD780FF>Elevated</color>{/LINK} by 20%.\\n\\nThe above effects last for 30s and can be triggered once every 15s.",
+          "is_actived": false,
+          "pos": 6,
+          "is_enhanced": false,
+          "enhanced_effect": "",
+          "can_enhanced": false
+        }
+      ],
+      "costumes": [],
+      "selected_properties": [
+        {
+          "property_type": 2000,
+          "base": "6586",
+          "add": "4159",
+          "final": "10744"
+        },
+        {
+          "property_type": 20,
+          "base": "17.1%",
+          "add": "",
+          "final": "17.1%"
+        },
+        {
+          "property_type": 2001,
+          "base": "449",
+          "add": "486",
+          "final": "934"
+        },
+        {
+          "property_type": 22,
+          "base": "68.0%",
+          "add": "",
+          "final": "68.0%"
+        },
+        {
+          "property_type": 2002,
+          "base": "403",
+          "add": "153",
+          "final": "556"
+        },
+        {
+          "property_type": 26,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 28,
+          "base": "89",
+          "add": "",
+          "final": "89"
+        },
+        {
+          "property_type": 27,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 46,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 23,
+          "base": "151.4%",
+          "add": "",
+          "final": "151.4%"
+        }
+      ],
+      "base_properties": [
+        {
+          "property_type": 2000,
+          "base": "6586",
+          "add": "4159",
+          "final": "10744"
+        },
+        {
+          "property_type": 2001,
+          "base": "449",
+          "add": "486",
+          "final": "934"
+        },
+        {
+          "property_type": 2002,
+          "base": "403",
+          "add": "153",
+          "final": "556"
+        },
+        {
+          "property_type": 28,
+          "base": "89",
+          "add": "",
+          "final": "89"
+        },
+        {
+          "property_type": 999999,
+          "base": "240",
+          "add": "",
+          "final": "240"
+        }
+      ],
+      "extra_properties": [
+        {
+          "property_type": 20,
+          "base": "17.1%",
+          "add": "",
+          "final": "17.1%"
+        },
+        {
+          "property_type": 22,
+          "base": "68.0%",
+          "add": "",
+          "final": "68.0%"
+        },
+        {
+          "property_type": 26,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 27,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 23,
+          "base": "151.4%",
+          "add": "",
+          "final": "151.4%"
+        },
+        {
+          "property_type": 80,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 81,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        }
+      ],
+      "element_properties": [
+        {
+          "property_type": 40,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 50,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 42,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 52,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 43,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 53,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 41,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 51,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 44,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 54,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 46,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 56,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 45,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 55,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 30,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 29,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        }
+      ],
+      "skills": [
+        {
+          "skill_id": 11491,
+          "skill_type": 1,
+          "level": 1,
+          "desc": "<color=#FFD780FF>Normal Attack</color>\\nPerforms up to 5 consecutive shots with a bow.\\n\\n<color=#FFD780FF>Charged Attack</color>\\nPerforms a more precise <color=#FFD780FF>Aimed Shot</color> with increased DMG.\\nWhile aiming, Cryo will accumulate on the arrowhead. A fully charged Cryo arrow will deal <color=#99FFFFFF>Cryo DMG</color>.\\n\\n<color=#FFD780FF>Plunging Attack</color>\\nFires off a shower of arrows in mid-air before falling and striking the ground, hitting opponents along the path and dealing AoE DMG upon impact.",
+          "skill_affix_list": [
+            {
+              "name": "1-Hit DMG",
+              "value": "39.6%"
+            },
+            {
+              "name": "2-Hit DMG",
+              "value": "40.3%"
+            },
+            {
+              "name": "3-Hit DMG",
+              "value": "25.2%×2"
+            },
+            {
+              "name": "4-Hit DMG",
+              "value": "18.3%×3"
+            },
+            {
+              "name": "5-Hit DMG",
+              "value": "65.7%"
+            },
+            {
+              "name": "Aimed Shot",
+              "value": "43.9%"
+            },
+            {
+              "name": "Fully-Charged Aimed Shot",
+              "value": "124.0%"
+            },
+            {
+              "name": "Plunge DMG",
+              "value": "56.8%"
+            },
+            {
+              "name": "Low/High Plunge DMG",
+              "value": "113.6%/141.9%"
+            }
+          ],
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f71a/cc29fde34aa6d42f8e110628a4bf2de2.png",
+          "is_unlock": true,
+          "name": "The Dawn Beyond the Everwinter",
+          "is_enhanced": false,
+          "enhanced_desc": "",
+          "before_enhanced_skill_attr_index": [],
+          "after_enhanced_skill_attr_index": [],
+          "can_enhanced": false
+        },
+        {
+          "skill_id": 11492,
+          "skill_type": 1,
+          "level": 1,
+          "desc": "Reveals the true nature of Transcendence, dealing <color=#99FFFFFF>AoE Cryo DMG</color> and unleashing her power in different ways and gaining different {LINK#N11490001}<color=#FFD780FF>Blessings</color>{/LINK} depending on whether the skill is tapped or held.\\n\\n<color=#FFD780FF>Tap</color>\\nGains the Blessing of <color=#FFD780FF>Love</color> and summons the <color=#FFD780FF>Palestar Crown</color>, an heirloom of the imperial court.\\nThe <color=#FFD780FF>Palestar Crown</color> follows the active character and deals 2 instances of <color=#99FFFFFF>AoE Cryo DMG</color> to nearby opponents every 2s.\\n{LINK#N11500004}<color=#FFD780FF>Radiance: Stellar Glimmer</color>{/LINK}: The second instance of DMG dealt by each <color=#FFD780FF>Palestar Crown</color> attack becomes <color=#99FFFFFF>AoE Cryo DMG</color> that is considered DMG from the corresponding Stellar Glimmer reaction.\\n\\n<color=#FFD780FF>Hold</color>\\nGains the Blessing of <color=#FFD780FF>Honor</color> and demonstrates the consummate skill at arms passed down by the imperial court.\\nIn this mode, Anastasya's Normal Attacks are replaced by a sequence of up to 5 attacks with the <color=#FFD780FF>Blessed Spear: Dolgomernoye</color>, dealing <color=#99FFFFFF>AoE Cryo DMG</color> that cannot be overridden by other Elemental Infusions. She cannot perform Charged Attacks in this mode, and gains increased interruption resistance along with the ability to move over water.\\n<color=#FFD780FF>Radiance: Stellar Glimmer</color>: The final instance of DMG from each Normal Attack performed with the <color=#FFD780FF>Blessed Spear</color> becomes <color=#99FFFFFF>AoE Cryo DMG</color> that is considered DMG from the corresponding Stellar Glimmer reaction.",
+          "skill_affix_list": [
+            {
+              "name": "Tap Skill DMG",
+              "value": "118.2%"
+            },
+            {
+              "name": "Hold Skill DMG",
+              "value": "157.6%"
+            },
+            {
+              "name": "Palestar Crown Cryo DMG",
+              "value": "64.0%×2"
+            },
+            {
+              "name": "Palestar Crown Stellar-Conduct/Stellar Swirl DMG",
+              "value": "33.6%/50.4%"
+            },
+            {
+              "name": "1-Hit Cryo DMG",
+              "value": "62.7%"
+            },
+            {
+              "name": "2-Hit Cryo DMG",
+              "value": "32.8%×2"
+            },
+            {
+              "name": "3-Hit Cryo DMG",
+              "value": "79.7%"
+            },
+            {
+              "name": "4-Hit Cryo DMG",
+              "value": "29.4%×3"
+            },
+            {
+              "name": "5-Hit Cryo DMG",
+              "value": "35.4%×3"
+            },
+            {
+              "name": "1-Hit Stellar-Conduct/Stellar Swirl DMG",
+              "value": "43.3%/65.0%"
+            },
+            {
+              "name": "2-Hit Stellar-Conduct/Stellar Swirl DMG",
+              "value": "45.4%/68.1%"
+            },
+            {
+              "name": "3-Hit Stellar-Conduct/Stellar Swirl DMG",
+              "value": "55.1%/82.7%"
+            },
+            {
+              "name": "4-Hit Stellar-Conduct/Stellar Swirl DMG",
+              "value": "63.0%/94.5%"
+            },
+            {
+              "name": "5-Hit Stellar-Conduct/Stellar Swirl DMG",
+              "value": "76.9%/115.3%"
+            },
+            {
+              "name": "Palestar Crown Duration",
+              "value": "20.0s"
+            },
+            {
+              "name": "Blessing of Honor Duration",
+              "value": "15.0s"
+            }
+          ],
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6b21d49b/6e166e0aab4c6b6413d60bda5b6df654.png",
+          "is_unlock": true,
+          "name": "Polestar's Divine Judgment",
+          "is_enhanced": false,
+          "enhanced_desc": "",
+          "before_enhanced_skill_attr_index": [],
+          "after_enhanced_skill_attr_index": [],
+          "can_enhanced": false
+        },
+        {
+          "skill_id": 11495,
+          "skill_type": 1,
+          "level": 1,
+          "desc": "Anastasya's current {LINK#N11490001}<color=#FFD780FF>Blessing</color>{/LINK} determines which Elemental Burst she can use and how she wields the power of {LINK#N11490002}<color=#FFD780FF>Sealing</color>{/LINK}.\\n\\n<color=#FFD780FF>To the New World</color>\\nCan be used while Anastasya holds the Blessing of <color=#FFD780FF>Love</color>. Deals <color=#99FFFFFF>AoE Cryo DMG</color> and pauses the Palestar Crown's duration timer.\\nDuring this time, all nearby party members deal increased Stellar Glimmer reaction DMG, and the Palestar Crown deals 1 additional instance of <color=#99FFFFFF>AoE Cryo DMG</color> that is considered Stellar-Conduct reaction DMG with each attack. Anastasya also <color=#FFD780FF>Seals</color> herself when she switches off-field during this time. When her <color=#FFD780FF>Sealed</color> state ends, she can use the special Unsealing Elemental Skill {LINK#N11490003}<color=#FFD780FF>Palestar Edict: Triumph</color>{/LINK}.\\n\\n<color=#FFD780FF>The Evernight Yields to Dawn</color>\\nCan be used while Anastasya holds the Blessing of <color=#FFD780FF>Honor</color>. Unleashes the power of the <color=#FFD780FF>Blessed Spear</color>, dealing <color=#99FFFFFF>AoE Cryo DMG</color> considered Stellar-Conduct reaction DMG, and pauses the Blessing's duration timer.\\nAnastasya also <color=#FFD780FF>Seals</color> up to 3 other party members. When the <color=#FFD780FF>Sealed</color> state ends, Anastasya can use the special Unsealing Elemental Skill {LINK#N11490004}<color=#FFD780FF>Palestar Edict: Doom</color>{/LINK}.\\n\\n<color=#FFD780FF>Radiance: Stellar Glimmer</color>: All Stellar-Conduct reaction DMG described above is instead dealt as <color=#99FFFFFF>AoE Cryo DMG</color> that is considered DMG from the corresponding Stellar Glimmer reaction.",
+          "skill_affix_list": [
+            {
+              "name": "To the New World Skill DMG",
+              "value": "200.4%"
+            },
+            {
+              "name": "To the New World Stellar Glimmer Reaction DMG Increase",
+              "value": "16.5%"
+            },
+            {
+              "name": "Palestar Crown Additional Stellar-Conduct/Stellar Swirl DMG",
+              "value": "11.2%/16.8%"
+            },
+            {
+              "name": "Triumph Stellar-Conduct/Stellar Swirl DMG",
+              "value": "222.7%/334.0%"
+            },
+            {
+              "name": "The Evernight Yields to Dawn Stellar-Conduct/Stellar Swirl DMG",
+              "value": "311.7%/467.6%"
+            },
+            {
+              "name": "Doom 1-Hit Cryo DMG",
+              "value": "26.7%×5"
+            },
+            {
+              "name": "Doom 1-Hit Stellar-Conduct/Stellar Swirl DMG",
+              "value": "66.8%/100.2%"
+            },
+            {
+              "name": "Doom 2-Hit Stellar-Conduct/Stellar Swirl DMG",
+              "value": "111.3%/167.0%"
+            },
+            {
+              "name": "Doom 3-Hit Stellar-Conduct/Stellar Swirl DMG",
+              "value": "155.9%/233.8%"
+            },
+            {
+              "name": "To the New World Duration",
+              "value": "20.0s"
+            },
+            {
+              "name": "The Evernight Yields to Dawn Duration",
+              "value": "14.0s"
+            },
+            {
+              "name": "CD",
+              "value": "18.0s"
+            },
+            {
+              "name": "Energy Cost",
+              "value": "50"
+            }
+          ],
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6b21d49b/5fdc915b8c99c7b81db84dd07f069e03.png",
+          "is_unlock": true,
+          "name": "To the New World",
+          "is_enhanced": false,
+          "enhanced_desc": "",
+          "before_enhanced_skill_attr_index": [],
+          "after_enhanced_skill_attr_index": [],
+          "can_enhanced": false
+        },
+        {
+          "skill_id": 14921,
+          "skill_type": 2,
+          "level": 1,
+          "desc": "All party members gain <color=#FFD780FF>Accolades</color> for 20s after Anastasya uses her Elemental Skill <color=#FFD780FF>Polestar's Divine Judgment</color>, increasing their CRIT DMG by 12%.\\nWhen a party member is {LINK#N11490002}<color=#FFD780FF>Sealed</color>{/LINK}, their <color=#FFD780FF>Accolades</color> are temporarily divided equally among party members who are not <color=#FFD780FF>Sealed</color> until 8s after that character's Sealed state ends.",
+          "skill_affix_list": [],
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6b21d49c/e1998817c7830b3d35952972f067540f.png",
+          "is_unlock": true,
+          "name": "The Radiant Reign of Night",
+          "is_enhanced": false,
+          "enhanced_desc": "",
+          "before_enhanced_skill_attr_index": [],
+          "after_enhanced_skill_attr_index": [],
+          "can_enhanced": false
+        },
+        {
+          "skill_id": 14922,
+          "skill_type": 2,
+          "level": 1,
+          "desc": "While Anastasya is in the party, Stellar Glimmer reactions triggered by any party member gain the following effects:\\n·<color=#FFD780FF>Stellar-Conduct</color>: The Polestar Field will be further enhanced each time it grants a buff, and creating a Starlight Prism will cause the Field to generate a buff instantly;\\n·<color=#FFD780FF>Stellar Swirl</color>: Newly created Stellar Vortices and Wandering Vortices are also immediately raised to Level 2. This level increase can trigger once every 1s. Stellar Swirl's base reaction multiplier is increased by 10%.",
+          "skill_affix_list": [],
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6b21d49c/e7d9795ce917c840d64d6cacc7f1af3c.png",
+          "is_unlock": false,
+          "name": "Lament for the Lost",
+          "is_enhanced": false,
+          "enhanced_desc": "",
+          "before_enhanced_skill_attr_index": [],
+          "after_enhanced_skill_attr_index": [],
+          "can_enhanced": false
+        },
+        {
+          "skill_id": 14923,
+          "skill_type": 2,
+          "level": 1,
+          "desc": "Anastasya will be in the <color=#FFD780FF>Radiance: Stellar-Conduct</color> state while within a {LINK#N11330003}<color=#FFD780FF>Polestar Field</color>{/LINK}, and in the <color=#FFD780FF>Radiance: Stellar Swirl</color> state for 8s after a party member triggers a Stellar Swirl reaction nearby.\\nParty members trigger Stellar-Conduct/Stellar Swirl reactions instead of Superconduct/Cryo Swirl reactions, respectively. Anastasya also increases party members' Stellar-Conduct and Stellar Swirl base DMG by 0.7% for every 100 ATK she has, up to a maximum increase of 14%.",
+          "skill_affix_list": [],
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6b21d49c/9e68a010395954328d20758fb85052d4.png",
+          "is_unlock": true,
+          "name": "Stellar Jubilee: Immaculate Return",
+          "is_enhanced": false,
+          "enhanced_desc": "",
+          "before_enhanced_skill_attr_index": [],
+          "after_enhanced_skill_attr_index": [],
+          "can_enhanced": false
+        },
+        {
+          "skill_id": 14925,
+          "skill_type": 2,
+          "level": 1,
+          "desc": "Party members gradually restore HP while out of combat in Snezhnaya (excluding Nod-Krai). This does not take effect in Domains, Trounce Domains, or the Spiral Abyss.\\nAdditionally, while Anastasya is in the party, the Eye of Graeae does not lose energy, and its energy is immediately replenished to 30% if it is below 30%.",
+          "skill_affix_list": [],
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6b21d49c/54c5b3b1414ce8a8efdda53c3e885e12.png",
+          "is_unlock": true,
+          "name": "The Falling Snow's Favor",
+          "is_enhanced": false,
+          "enhanced_desc": "",
+          "before_enhanced_skill_attr_index": [],
+          "after_enhanced_skill_attr_index": [],
+          "can_enhanced": false
+        }
+      ],
+      "recommend_relic_property": {
+        "recommend_properties": {
+          "sand_main_property_list": [],
+          "goblet_main_property_list": [],
+          "circlet_main_property_list": [],
+          "sub_property_list": []
+        },
+        "custom_properties": null,
+        "has_set_recommend_prop": false
+      },
+      "weapon_skin": null,
+      "unlock_tps": false
+    },
+    {
+      "base": {
+        "id": 10000077,
+        "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/d7ec9b285faccd804b54fa026dde96e8.png",
+        "name": "Yaoyao",
+        "element": "Dendro",
+        "fetter": 1,
+        "level": 1,
+        "rarity": 4,
+        "actived_constellation_num": 0,
+        "image": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/image_7/f94480f1f92837f11b9cae611e132e8d.png",
+        "is_chosen": false,
+        "side_icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f727/819994f51843b91ff6ec7f71cfa76293.png",
+        "weapon_type": 13,
+        "weapon": {
+          "id": 13101,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/ca0ea04c05d8994f0b7e836012e38563.png",
+          "type": 13,
+          "rarity": 1,
+          "level": 1,
+          "affix_level": 1,
+          "name": "Beginner's Protector"
+        }
+      },
+      "weapon": {
+        "id": 13101,
+        "name": "Beginner's Protector",
+        "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/ca0ea04c05d8994f0b7e836012e38563.png",
+        "type": 13,
+        "rarity": 1,
+        "level": 1,
+        "promote_level": 0,
+        "type_name": "Polearm",
+        "desc": "A polearm as straight as a flag pole. Well suited to most combat situations, it has an imposing presence when swung.",
+        "affix_level": 1,
+        "main_property": {
+          "property_type": 4,
+          "base": "",
+          "add": "",
+          "final": "23"
+        },
+        "sub_property": null
+      },
+      "relics": [],
+      "constellations": [
+        {
+          "id": 771,
+          "name": "Adeptus' Tutelage",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f721/9d978a1bad3d4be1e3bdc14e6d9d9ef6.png",
+          "effect": "When <color=#FFD780FF>White Jade Radishes</color> explode, active characters within their AoE will gain 15% <color=#99FF88FF>Dendro DMG Bonus</color> for 8s and have 15 Stamina restored to them. This form of Stamina Restoration can only be triggered every 5s.",
+          "is_actived": false,
+          "pos": 1,
+          "is_enhanced": false,
+          "enhanced_effect": "",
+          "can_enhanced": false
+        },
+        {
+          "id": 772,
+          "name": "Innocent",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f721/d63f13b8ac29dbf6dcf04ccbfb573e6b.png",
+          "effect": "While affected by the Adeptal Legacy state caused by <color=#FFD780FF>Moonjade Descent</color>, if White Jade Radish explosions hit opponents, 3 Energy will be restored to Yaoyao. This form of Energy regeneration can occur once every 0.8s.",
+          "is_actived": false,
+          "pos": 2,
+          "is_enhanced": false,
+          "enhanced_effect": "",
+          "can_enhanced": false
+        },
+        {
+          "id": 773,
+          "name": "Loyal and Kind",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f721/4f50a34cccbf8eaa4a1afc453060dfe6.png",
+          "effect": "Increases the Level of <color=#FFD780FF>Raphanus Sky Cluster</color> by 3.\\nMaximum upgrade level is 15.",
+          "is_actived": false,
+          "pos": 3,
+          "is_enhanced": false,
+          "enhanced_effect": "",
+          "can_enhanced": false
+        },
+        {
+          "id": 774,
+          "name": "Winsome",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f721/abe4fff4f96292da47e9b14b6ef63962.png",
+          "effect": "After using <color=#FFD780FF>Raphanus Sky Cluster</color> or <color=#FFD780FF>Moonjade Descent</color>, Yaoyao's Elemental Mastery will be increased based on 0.3% of her Max HP for 8s. The maximum Elemental Mastery she can gain this way is 120.",
+          "is_actived": false,
+          "pos": 4,
+          "is_enhanced": false,
+          "enhanced_effect": "",
+          "can_enhanced": false
+        },
+        {
+          "id": 775,
+          "name": "Compassionate",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f721/3299367b2e7a89b8f7a92513e8e7340d.png",
+          "effect": "Increases the Level of <color=#FFD780FF>Moonjade Descent</color> by 3.\\nMaximum upgrade level is 15.",
+          "is_actived": false,
+          "pos": 5,
+          "is_enhanced": false,
+          "enhanced_effect": "",
+          "can_enhanced": false
+        },
+        {
+          "id": 776,
+          "name": "Beneficent",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f721/6130e62f97814a6e22b018ef8372cac7.png",
+          "effect": "For every 2 White Jade Radishes <color=#FFD780FF>Yuegui: Throwing Mode</color> throws out, the next throw will also release a Mega Radish that will have a larger AoE than the standard White Jade Radish and have the following effects upon exploding:\\n·Deals <color=#99FF88FF>AoE Dendro DMG</color> based on 75% of Yaoyao's ATK.\\n·Restores HP for the active character based on 7.5% of Yaoyao's Max HP.\\n\\nEvery Yuegui: Throwing Mode can throw out a maximum of 2 Mega Radishes.",
+          "is_actived": false,
+          "pos": 6,
+          "is_enhanced": false,
+          "enhanced_effect": "",
+          "can_enhanced": false
+        }
+      ],
+      "costumes": [],
+      "selected_properties": [
+        {
+          "property_type": 2000,
+          "base": "1030",
+          "add": "",
+          "final": "1030"
+        },
+        {
+          "property_type": 20,
+          "base": "5.0%",
+          "add": "",
+          "final": "5.0%"
+        },
+        {
+          "property_type": 2001,
+          "base": "41",
+          "add": "",
+          "final": "41"
+        },
+        {
+          "property_type": 22,
+          "base": "50.0%",
+          "add": "",
+          "final": "50.0%"
+        },
+        {
+          "property_type": 2002,
+          "base": "63",
+          "add": "",
+          "final": "63"
+        },
+        {
+          "property_type": 26,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 28,
+          "base": "0",
+          "add": "",
+          "final": "0"
+        },
+        {
+          "property_type": 27,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 43,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 23,
+          "base": "100.0%",
+          "add": "",
+          "final": "100.0%"
+        }
+      ],
+      "base_properties": [
+        {
+          "property_type": 2000,
+          "base": "1030",
+          "add": "",
+          "final": "1030"
+        },
+        {
+          "property_type": 2001,
+          "base": "41",
+          "add": "",
+          "final": "41"
+        },
+        {
+          "property_type": 2002,
+          "base": "63",
+          "add": "",
+          "final": "63"
+        },
+        {
+          "property_type": 28,
+          "base": "0",
+          "add": "",
+          "final": "0"
+        },
+        {
+          "property_type": 999999,
+          "base": "240",
+          "add": "",
+          "final": "240"
+        }
+      ],
+      "extra_properties": [
+        {
+          "property_type": 20,
+          "base": "5.0%",
+          "add": "",
+          "final": "5.0%"
+        },
+        {
+          "property_type": 22,
+          "base": "50.0%",
+          "add": "",
+          "final": "50.0%"
+        },
+        {
+          "property_type": 26,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 27,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 23,
+          "base": "100.0%",
+          "add": "",
+          "final": "100.0%"
+        },
+        {
+          "property_type": 80,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 81,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        }
+      ],
+      "element_properties": [
+        {
+          "property_type": 40,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 50,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 42,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 52,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 43,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 53,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 41,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 51,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 44,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 54,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 46,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 56,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 45,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 55,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 30,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 29,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        }
+      ],
+      "skills": [
+        {
+          "skill_id": 10771,
+          "skill_type": 1,
+          "level": 1,
+          "desc": "<color=#FFD780FF>Normal Attack</color>\\nPerforms up to 4 consecutive spear strikes.\\n\\n<color=#FFD780FF>Charged Attack</color>\\nConsumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.\\n\\n<color=#FFD780FF>Plunging Attack</color>\\nPlunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+          "skill_affix_list": [
+            {
+              "name": "1-Hit DMG",
+              "value": "51.0%"
+            },
+            {
+              "name": "2-Hit DMG",
+              "value": "47.4%"
+            },
+            {
+              "name": "3-Hit DMG",
+              "value": "31.4%+32.9%"
+            },
+            {
+              "name": "4-Hit DMG",
+              "value": "77.9%"
+            },
+            {
+              "name": "Charged Attack DMG",
+              "value": "112.7%"
+            },
+            {
+              "name": "Charged Attack Stamina Cost",
+              "value": "25.0"
+            },
+            {
+              "name": "Plunge DMG",
+              "value": "63.9%"
+            },
+            {
+              "name": "Low/High Plunge DMG",
+              "value": "128%/160%"
+            }
+          ],
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f71a/0a4af4ecb63b4741aa3e42d18a2a0c21.png",
+          "is_unlock": true,
+          "name": "Toss 'N' Turn Spear",
+          "is_enhanced": false,
+          "enhanced_desc": "",
+          "before_enhanced_skill_attr_index": [],
+          "after_enhanced_skill_attr_index": [],
+          "can_enhanced": false
+        },
+        {
+          "skill_id": 10772,
+          "skill_type": 1,
+          "level": 1,
+          "desc": "Calls upon \"Yuegui: Throwing Mode,\" a special device created by a certain adeptus to help Yaoyao solve her problems.\\nThis skill will be used differently in Holding Mode.\\n\\n<color=#FFD780FF>Hold</color>\\nEnters Aiming Mode to adjust the throw direction.\\n\\n<color=#FFD780FF>Yuegui: Throwing Mode</color>\\nThrows out White Jade Radishes that will explode upon hitting characters or opponents, dealing <color=#99FF88FF>Dendro DMG</color> to opponents within a certain AoE, and healing characters within that same AoE based on Yaoyao's Max HP. If a radish does not hit either an opponent or a character, the radish will remain where it is and explode on contact with a character or opponent, or will explode after its duration expires.\\nYuegui: Throwing Mode will choose its radish-throw targets.\\n·If all nearby characters have more than 70% HP remaining, then it will throw the radish at a nearby opponent.\\n·If nearby characters have 70% or less HP remaining, it will throw a radish at the character with the lowest HP percentage remaining. If no opponents exist nearby, Yuegui will also throw White Jade Radishes at characters if they all have more than 70% HP and less than 100% HP remaining. Otherwise, it will throw radishes into the area at random.\\n\\nA maximum of 2 instances of Yuegui: Throwing Mode can exist at any one time.\\n\\n<i>\"A radish a day keeps trouble away! ... Oh, this isn't about a radish's medical properties, exactly, but it does have some health benefits, yeah!\"</i>",
+          "skill_affix_list": [
+            {
+              "name": "White Jade Radish DMG",
+              "value": "29.9%"
+            },
+            {
+              "name": "White Jade Radish Healing",
+              "value": "1.71% Max HP+165"
+            },
+            {
+              "name": "Yuegui: Throwing Mode Duration",
+              "value": "10.0s"
+            },
+            {
+              "name": "White Jade Radish Duration",
+              "value": "5.0s"
+            },
+            {
+              "name": "CD",
+              "value": "15.0s"
+            }
+          ],
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f71a/0da86207ab21ec1681024874068726b7.png",
+          "is_unlock": true,
+          "name": "Raphanus Sky Cluster",
+          "is_enhanced": false,
+          "enhanced_desc": "",
+          "before_enhanced_skill_attr_index": [],
+          "after_enhanced_skill_attr_index": [],
+          "can_enhanced": false
+        },
+        {
+          "skill_id": 10775,
+          "skill_type": 1,
+          "level": 1,
+          "desc": "At the enjoinment of a certain adeptus, Yuegui's full potential can be unleashed in an emergency, dealing <color=#99FF88FF>Dendro DMG</color> to nearby opponents and entering an (in some sense) unsurpassed Adeptal Legacy state.\\n\\n<color=#FFD780FF>Adeptal Legacy</color>\\n·White Jade Radishes generated will be changed to heal and deal DMG according to this skill. Explosions will heal all nearby party members, and the <color=#99FF88FF>Dendro DMG</color> that they deal will be viewed as Elemental Burst DMG instead.\\n·Summons \"Yuegui: Jumping Mode\" at intervals until their limit has been reached. The behavior of this version of Yuegui is the same as that of \"Yuegui: Throwing Mode\" in the Elemental Skill, Raphanus Sky Cluster. A maximum of 3 Yuegui: Jumping Mode can exist at any one time.\\n·Yaoyao's Movement SPD is increased by 15%.\\n·Yaoyao's <color=#99FF88FF>Dendro RES</color> will be increased.\\n\\nThe Adeptal Legacy state will end once Yaoyao is off-field, and all remaining Yuegui: Jumping Mode will be cleared once this state ends.\\n\\n<i>\"Eh? Which one of these is actually Yuegui, you ask? Aren't they all Yuegui?\"</i>",
+          "skill_affix_list": [
+            {
+              "name": "Skill DMG",
+              "value": "114.6%"
+            },
+            {
+              "name": "Adeptal Legacy White Jade Radish DMG",
+              "value": "72.2%"
+            },
+            {
+              "name": "Adeptal Legacy White Jade Radish Healing",
+              "value": "2.02% Max HP+194"
+            },
+            {
+              "name": "Dendro RES Bonus",
+              "value": "50%"
+            },
+            {
+              "name": "Adeptal Legacy Duration",
+              "value": "5.0s"
+            },
+            {
+              "name": "CD",
+              "value": "20.0s"
+            },
+            {
+              "name": "Energy Cost",
+              "value": "80"
+            }
+          ],
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f71a/9ba09accaaa5abc0ded45a71ab4a12a6.png",
+          "is_unlock": true,
+          "name": "Moonjade Descent",
+          "is_enhanced": false,
+          "enhanced_desc": "",
+          "before_enhanced_skill_attr_index": [],
+          "after_enhanced_skill_attr_index": [],
+          "can_enhanced": false
+        },
+        {
+          "skill_id": 7721,
+          "skill_type": 2,
+          "level": 1,
+          "desc": "While affected by the Adeptal Legacy state caused by <color=#FFD780FF>Moonjade Descent</color>, Yaoyao will constantly throw White Jade Radishes at nearby opponents when she is sprinting, jumping, or running. She can throw 1 White Jade Radish this way once every 0.6s.",
+          "skill_affix_list": [],
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f721/ecada89b2936702538feef07b609963f.png",
+          "is_unlock": false,
+          "name": "Starscatter",
+          "is_enhanced": false,
+          "enhanced_desc": "",
+          "before_enhanced_skill_attr_index": [],
+          "after_enhanced_skill_attr_index": [],
+          "can_enhanced": false
+        },
+        {
+          "skill_id": 7722,
+          "skill_type": 2,
+          "level": 1,
+          "desc": "When <color=#FFD780FF>White Jade Radishes</color> explode, active characters within their AoE will regain HP every 1s based on 0.8% of Yaoyao's Max HP. This effect lasts 5s.",
+          "skill_affix_list": [],
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f721/d408339698811671f3a2bb16e77af3c1.png",
+          "is_unlock": false,
+          "name": "In Others' Shoes",
+          "is_enhanced": false,
+          "enhanced_desc": "",
+          "before_enhanced_skill_attr_index": [],
+          "after_enhanced_skill_attr_index": [],
+          "can_enhanced": false
+        },
+        {
+          "skill_id": 7723,
+          "skill_type": 2,
+          "level": 1,
+          "desc": "When Yaoyao is in the party, your characters will not startle Crystalflies and certain other animals when getting near them.\\nCheck the \"Other\" sub-category of the \"Living Beings / Wildlife\" section in the Archive for creatures this skill works on.",
+          "skill_affix_list": [],
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f721/73061f194cb1793cfe3a3df302c32a91.png",
+          "is_unlock": true,
+          "name": "Tailing on Tiptoes",
+          "is_enhanced": false,
+          "enhanced_desc": "",
+          "before_enhanced_skill_attr_index": [],
+          "after_enhanced_skill_attr_index": [],
+          "can_enhanced": false
+        }
+      ],
+      "recommend_relic_property": {
+        "recommend_properties": {
+          "sand_main_property_list": [
+            3
+          ],
+          "goblet_main_property_list": [
+            3
+          ],
+          "circlet_main_property_list": [
+            26
+          ],
+          "sub_property_list": [
+            3
+          ]
+        },
+        "custom_properties": null,
+        "has_set_recommend_prop": false
+      },
+      "weapon_skin": null,
+      "unlock_tps": false
+    },
+    {
+      "base": {
+        "id": 10000074,
+        "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/523506069469ad5f09b79daf6ed3a285.png",
+        "name": "Layla",
+        "element": "Cryo",
+        "fetter": 1,
+        "level": 1,
+        "rarity": 4,
+        "actived_constellation_num": 4,
+        "image": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/image_7/7f6d246705ba2a1fd1f4b137d5c92a16.png",
+        "is_chosen": false,
+        "side_icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f727/dd8bc4f0aaa4688582f2df8e02fe7d5d.png",
+        "weapon_type": 1,
+        "weapon": {
+          "id": 11101,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/0b590e80914fdb8e348323fff888be0c.png",
+          "type": 1,
+          "rarity": 1,
+          "level": 1,
+          "affix_level": 1,
+          "name": "Dull Blade"
+        }
+      },
+      "weapon": {
+        "id": 11101,
+        "name": "Dull Blade",
+        "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/0b590e80914fdb8e348323fff888be0c.png",
+        "type": 1,
+        "rarity": 1,
+        "level": 1,
+        "promote_level": 0,
+        "type_name": "Sword",
+        "desc": "Youthful dreams and the thrill of adventure. If this isn't enough, then make it up with valiance.",
+        "affix_level": 1,
+        "main_property": {
+          "property_type": 4,
+          "base": "",
+          "add": "",
+          "final": "23"
+        },
+        "sub_property": null
+      },
+      "relics": [],
+      "constellations": [
+        {
+          "id": 741,
+          "name": "Fortress of Fantasy",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f721/57b3b2a142ef109eab17f5f9830d262c.png",
+          "effect": "The Shield Absorption of the Curtain of Slumber generated by <color=#FFD780FF>Nights of Formal Focus</color> is increased by 20%.\\nAdditionally, when unleashing Nights of Formal Focus, she will generate a shield for any nearby party members who are not being protected by a Curtain of Slumber. This shield will have 35% of the absorption of a Curtain of Slumber, will last for 12s, and will absorb <color=#99FFFFFF>Cryo DMG</color> with 250% effectiveness.",
+          "is_actived": true,
+          "pos": 1,
+          "is_enhanced": false,
+          "enhanced_effect": "",
+          "can_enhanced": false
+        },
+        {
+          "id": 742,
+          "name": "Light's Remit",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f721/c620c0d1adff56e4590e8e76a5869610.png",
+          "effect": "When Shooting Stars from <color=#FFD780FF>Nights of Formal Focus</color> strike opponents, they will each restore 1 Energy to Layla. Each Shooting Star can restore Energy to her in this manner once.",
+          "is_actived": true,
+          "pos": 2,
+          "is_enhanced": false,
+          "enhanced_effect": "",
+          "can_enhanced": false
+        },
+        {
+          "id": 743,
+          "name": "Secrets of the Night",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f721/e4a3469cc083b3761ad5862685f3f9a1.png",
+          "effect": "Increases the Level of <color=#FFD780FF>Nights of Formal Focus</color> by 3.\\nMaximum upgrade level is 15.",
+          "is_actived": true,
+          "pos": 3,
+          "is_enhanced": false,
+          "enhanced_effect": "",
+          "can_enhanced": false
+        },
+        {
+          "id": 744,
+          "name": "Starry Illumination",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f721/78234fae79af697267b258c0cac03b91.png",
+          "effect": "When <color=#FFD780FF>Nights of Formal Focus</color> starts to fire off Shooting Stars, it will grant all nearby party members the Dawn Star effect, causing their Normal and Charged Attack DMG to increase based on 5% of Layla's Max HP.\\nDawn Star can last up to 3s and will be removed 0.05s after dealing Normal or Charged Attack DMG.",
+          "is_actived": true,
+          "pos": 4,
+          "is_enhanced": false,
+          "enhanced_effect": "",
+          "can_enhanced": false
+        },
+        {
+          "id": 745,
+          "name": "Stream of Consciousness",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f721/6c504cfb71bdeca9d605bc17913f7284.png",
+          "effect": "Increases the Level of <color=#FFD780FF>Dream of the Star-Stream Shaker</color> by 3.\\nMaximum upgrade level is 15.",
+          "is_actived": false,
+          "pos": 5,
+          "is_enhanced": false,
+          "enhanced_effect": "",
+          "can_enhanced": false
+        },
+        {
+          "id": 746,
+          "name": "Radiant Soulfire",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f721/bdfa7a080c8ac8d0f60a7dbc1cf02d26.png",
+          "effect": "Shooting Stars from <color=#FFD780FF>Nights of Formal Focus</color> deal 40% increased DMG, and Starlight Slugs from <color=#FFD780FF>Dream of the Star-Stream Shaker</color> deal 40% increased DMG.\\nAdditionally, the interval between the creation of Night Stars via Nights of Formal Focus is decreased by 20%.",
+          "is_actived": false,
+          "pos": 6,
+          "is_enhanced": false,
+          "enhanced_effect": "",
+          "can_enhanced": false
+        }
+      ],
+      "costumes": [],
+      "selected_properties": [
+        {
+          "property_type": 2000,
+          "base": "930",
+          "add": "",
+          "final": "930"
+        },
+        {
+          "property_type": 20,
+          "base": "5.0%",
+          "add": "",
+          "final": "5.0%"
+        },
+        {
+          "property_type": 2001,
+          "base": "41",
+          "add": "",
+          "final": "41"
+        },
+        {
+          "property_type": 22,
+          "base": "50.0%",
+          "add": "",
+          "final": "50.0%"
+        },
+        {
+          "property_type": 2002,
+          "base": "55",
+          "add": "",
+          "final": "55"
+        },
+        {
+          "property_type": 26,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 28,
+          "base": "0",
+          "add": "",
+          "final": "0"
+        },
+        {
+          "property_type": 27,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 46,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 23,
+          "base": "100.0%",
+          "add": "",
+          "final": "100.0%"
+        }
+      ],
+      "base_properties": [
+        {
+          "property_type": 2000,
+          "base": "930",
+          "add": "",
+          "final": "930"
+        },
+        {
+          "property_type": 2001,
+          "base": "41",
+          "add": "",
+          "final": "41"
+        },
+        {
+          "property_type": 2002,
+          "base": "55",
+          "add": "",
+          "final": "55"
+        },
+        {
+          "property_type": 28,
+          "base": "0",
+          "add": "",
+          "final": "0"
+        },
+        {
+          "property_type": 999999,
+          "base": "240",
+          "add": "",
+          "final": "240"
+        }
+      ],
+      "extra_properties": [
+        {
+          "property_type": 20,
+          "base": "5.0%",
+          "add": "",
+          "final": "5.0%"
+        },
+        {
+          "property_type": 22,
+          "base": "50.0%",
+          "add": "",
+          "final": "50.0%"
+        },
+        {
+          "property_type": 26,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 27,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 23,
+          "base": "100.0%",
+          "add": "",
+          "final": "100.0%"
+        },
+        {
+          "property_type": 80,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 81,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        }
+      ],
+      "element_properties": [
+        {
+          "property_type": 40,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 50,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 42,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 52,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 43,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 53,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 41,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 51,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 44,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 54,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 46,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 56,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 45,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 55,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 30,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        {
+          "property_type": 29,
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        }
+      ],
+      "skills": [
+        {
+          "skill_id": 10741,
+          "skill_type": 1,
+          "level": 1,
+          "desc": "<color=#FFD780FF>Normal Attack</color>\\nPerforms up to 3 rapid strikes.\\n\\n<color=#FFD780FF>Charged Attack</color>\\nConsumes a certain amount of Stamina to unleash 2 rapid sword strikes.\\n\\n<color=#FFD780FF>Plunging Attack</color>\\nPlunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+          "skill_affix_list": [
+            {
+              "name": "1-Hit DMG",
+              "value": "51.2%"
+            },
+            {
+              "name": "2-Hit DMG",
+              "value": "48.5%"
+            },
+            {
+              "name": "3-Hit DMG",
+              "value": "73.0%"
+            },
+            {
+              "name": "Charged Attack DMG",
+              "value": "47.7%+52.5%"
+            },
+            {
+              "name": "Charged Attack Stamina Cost",
+              "value": "20.0"
+            },
+            {
+              "name": "Plunge DMG",
+              "value": "63.9%"
+            },
+            {
+              "name": "Low/High Plunge DMG",
+              "value": "128%/160%"
+            }
+          ],
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f71a/3f016e2d606ca39ea86e24d5245dfa5b.png",
+          "is_unlock": true,
+          "name": "Sword of the Radiant Path",
+          "is_enhanced": false,
+          "enhanced_desc": "",
+          "before_enhanced_skill_attr_index": [],
+          "after_enhanced_skill_attr_index": [],
+          "can_enhanced": false
+        },
+        {
+          "skill_id": 10742,
+          "skill_type": 1,
+          "level": 4,
+          "desc": "Puts forth a shield known as the Curtain of Slumber, dealing <color=#99FFFFFF>AoE Cryo DMG</color>.\\nThe Curtain of Slumber's DMG Absorption is based on Layla's Max HP and absorbs <color=#99FFFFFF>Cryo DMG</color> with 250% effectiveness. When the shield is deployed, Layla will have <color=#99FFFFFF>Cryo</color> applied to her briefly.\\n\\n<color=#FFD780FF>Night Stars and Shooting Stars</color>\\nWhile the Curtain of Slumber is active, it will create 1 Night Star that will be attached to it every 1.5s. When a character protected by this shield uses an Elemental Skill, 2 Night Stars will be created. Night Stars can be created once every 0.3s in this way. A maximum of 4 Night Stars can be accumulated at any one time.\\nOnce the Curtain of Slumber has accumulated 4 Night Stars and there are opponents nearby, these Night Stars will transform into homing Shooting Stars that will be fired off in sequence, dealing <color=#99FFFFFF>Cryo DMG</color> to any opponents hit.\\nIf the Curtain of Slumber's duration ends or it is destroyed, the Night Stars will disappear. If they are already being fired off as Shooting Stars, these Shooting Stars will last until this wave of shots ends.\\n\\nNew Night Stars cannot be created until the previous wave of Shooting Stars has been fired completely.\\n\\n<i>\"She and I are like two master artisans who have never met, yet who sit at the same cushioned seat, embroidering the same dream-flower.\"</i>",
+          "skill_affix_list": [
+            {
+              "name": "Skill DMG",
+              "value": "16.0%"
+            },
+            {
+              "name": "Shooting Star DMG",
+              "value": "18.4%"
+            },
+            {
+              "name": "Base Shield DMG Absorption",
+              "value": "13.5% Max HP+1378"
+            },
+            {
+              "name": "Shield Duration",
+              "value": "12.0s"
+            },
+            {
+              "name": "CD",
+              "value": "12.0s"
+            }
+          ],
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f71a/27b67f75f5d25d7d5c43ccbdc3c7c59f.png",
+          "is_unlock": true,
+          "name": "Nights of Formal Focus",
+          "is_enhanced": false,
+          "enhanced_desc": "",
+          "before_enhanced_skill_attr_index": [],
+          "after_enhanced_skill_attr_index": [],
+          "can_enhanced": false
+        },
+        {
+          "skill_id": 10745,
+          "skill_type": 1,
+          "level": 1,
+          "desc": "Unleashes a Celestial Dreamsphere that constantly fires Starlight Slugs at opponents within its AoE, dealing <color=#99FFFFFF>Cryo DMG</color>.\\nWhen a Starlight Slug hits, it will generate 1 Night Star for nearby Curtains of Slumber. Each Curtain of Slumber can gain 1 Night Star this way every 0.5s.\\n\\n<i>\"Sleep now, sleep now; and may many destinies be revealed before your slumbering eyes, within your star-paved dreams.\"</i>",
+          "skill_affix_list": [
+            {
+              "name": "Starlight Slug DMG",
+              "value": "4.6% Max HP"
+            },
+            {
+              "name": "Duration",
+              "value": "12.0s"
+            },
+            {
+              "name": "CD",
+              "value": "12.0s"
+            },
+            {
+              "name": "Energy Cost",
+              "value": "40"
+            }
+          ],
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f71a/c95077d2537c455d5b75e3755f487d31.png",
+          "is_unlock": true,
+          "name": "Dream of the Star-Stream Shaker",
+          "is_enhanced": false,
+          "enhanced_desc": "",
+          "before_enhanced_skill_attr_index": [],
+          "after_enhanced_skill_attr_index": [],
+          "can_enhanced": false
+        },
+        {
+          "skill_id": 7421,
+          "skill_type": 2,
+          "level": 1,
+          "desc": "While the <color=#FFD780FF>Curtain of Slumber</color> is active, the Deep Sleep effect will activate each time the Curtain gains 1 Night Star:\\n·The Shield Strength of a character under the effect of the Curtain of Slumber increases by 6%.\\n·This effect can have a maximum of 4 stacks and persists until the Curtain of Slumber disappears.",
+          "skill_affix_list": [],
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f721/08d7b0bfdcaab8dfda29dfd449aaa970.png",
+          "is_unlock": false,
+          "name": "Like Nascent Light",
+          "is_enhanced": false,
+          "enhanced_desc": "",
+          "before_enhanced_skill_attr_index": [],
+          "after_enhanced_skill_attr_index": [],
+          "can_enhanced": false
+        },
+        {
+          "skill_id": 7422,
+          "skill_type": 2,
+          "level": 1,
+          "desc": "The DMG dealt by the Shooting Stars fired by <color=#FFD780FF>Nights of Formal Focus</color> is increased by 1.5% of Layla's Max HP.",
+          "skill_affix_list": [],
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f721/90e266b3bc0ba21e173dbb1c84e2cd91.png",
+          "is_unlock": false,
+          "name": "Sweet Slumber Undisturbed",
+          "is_enhanced": false,
+          "enhanced_desc": "",
+          "before_enhanced_skill_attr_index": [],
+          "after_enhanced_skill_attr_index": [],
+          "can_enhanced": false
+        },
+        {
+          "skill_id": 7423,
+          "skill_type": 2,
+          "level": 1,
+          "desc": "When Layla crafts Character Talent Materials, she has a 10% chance to receive double the product.",
+          "skill_affix_list": [],
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f721/906804f86539454fcdad7f00f255bf9b.png",
+          "is_unlock": true,
+          "name": "Shadowy Dream-Signs",
+          "is_enhanced": false,
+          "enhanced_desc": "",
+          "before_enhanced_skill_attr_index": [],
+          "after_enhanced_skill_attr_index": [],
+          "can_enhanced": false
+        }
+      ],
+      "recommend_relic_property": {
+        "recommend_properties": {
+          "sand_main_property_list": [
+            3
+          ],
+          "goblet_main_property_list": [
+            3
+          ],
+          "circlet_main_property_list": [
+            3
+          ],
+          "sub_property_list": [
+            3
           ]
         },
         "custom_properties": null,
