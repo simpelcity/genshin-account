@@ -1,13 +1,35 @@
 {
-  "nickname": "Caelia",
-  "level": 55,
-  "owned_characters": 46,
-  "user_id": 740082438,
-  "region": "os_euro",
-  "region_name": "Europe Server",
-  "days_active": 93,
-  "achievements": 503,
-  "spiral_abyss": "8-3",
-  "last_updated": "2026-12-16T19:12",
+  "last_updated": "2026-12-17T14:59",
+  "user_info": {
+    "nickname": "Caelia",
+    "level": 55,
+    "user_id": 740082438,
+    "region": "os_euro",
+    "region_name": "Europe Server",
+    "owned_characters": 48,
+    "days_active": 94,
+    "achievements": 509,
+    "spiral_abyss": "11-1",
+    "imaginarium_theater": "-",
+    "stygian_onslaught": "-"
+  },
+  "pity": {
+    "character": 0,
+    "weapon": 17,
+    "standard": 14
+  },
+  "currency": {
+    "primogems": 30,
+    "mora": 12094,
+    "starglitter": 2,
+    "stardust": 2571,
+    "resin": 32,
+    "condensed_resin": 0,
+    "fragile_resin": 0
+  },
+  "fates": {
+    "intertwined": 0,
+    "acquint": 0
+  },
   "need_update": []
 }

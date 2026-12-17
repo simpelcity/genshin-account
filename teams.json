@@ -9,8 +9,8 @@
           "name": "Valeriy"
         },
         {
-          "id": 100000013,
-          "name": "Traveler"
+          "id": 10000007,
+          "name": "Cryo Traveler"
         },
         {
           "id": 10000112,
@@ -26,8 +26,8 @@
       "team_name": "Explo Squad",
       "team_members": [
         {
-          "id": 100000013,
-          "name": "Traveler"
+          "id": 10000007,
+          "name": "Cryo Traveler"
         },
         {
           "id": 10000143,
@@ -47,8 +47,8 @@
       "team_name": "Stellar-Swirl",
       "team_members": [
         {
-          "id": 100000013,
-          "name": "Traveler"
+          "id": 10000007,
+          "name": "Cryo Traveler"
         },
         {
           "id": 10000143,
@@ -68,8 +68,8 @@
       "team_name": "Cryo Regisvine",
       "team_members": [
         {
-          "id": 100000012,
-          "name": "Traveler"
+          "id": 10000007,
+          "name": "Pyro Traveler"
         },
         {
           "id": 10000003,
@@ -89,8 +89,8 @@
       "team_name": "Dendro Traveler",
       "team_members": [
         {
-          "id": 100000010,
-          "name": "Traveler"
+          "id": 10000007,
+          "name": "Dendro Traveler"
         },
         {
           "id": 10000014,
@@ -122,8 +122,8 @@
           "name": "Furina"
         },
         {
-          "id": 100000012,
-          "name": "Traveler"
+          "id": 10000007,
+          "name": "Pyro Traveler"
         }
       ]
     },
@@ -152,8 +152,8 @@
       "team_name": "Mitya-Conduct",
       "team_members": [
         {
-          "id": 100000013,
-          "name": "Traveler"
+          "id": 10000007,
+          "name": "Cryo Traveler"
         },
         {
           "id": 10000136,
@@ -206,8 +206,8 @@
           "name": "Lynette"
         },
         {
-          "id": 100000013,
-          "name": "Traveler"
+          "id": 10000007,
+          "name": "Cryo Traveler"
         }
       ]
     }
